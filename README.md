@@ -1,0 +1,69 @@
+# Oral History of Criminology Project: Interview Dataset
+
+A structured, versioned list of every interview published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). Each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
+
+- **Source:** https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
+- **Data as of:** 2026-11-29
+- **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
+- **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
+- **What is not here:** full transcripts, page HTML and video files. Read and watch the interviews on the OHCP website; this dataset publishes counts and descriptive fields only.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `data/ohcp_interviews.csv` | Main table, one row per interviewee page (UTF-8). |
+| `data/ohcp_other_recordings.csv` | Panels and bonus videos that are not OHCP interviews per se, one row per recording, kept for reference. |
+| `data/ohcp_videos.csv` | One row per recording with video ID, length in seconds, length source, channel, upload date, raw caption, caption year, recording year, year evidence, spoken and raw word counts, words per minute. |
+| `data/ohcp_excluded_and_aliases.csv` | Every site URL that is not a row, with the reason or the canonical page it points to. |
+| `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
+| `data/ohcp_dataset.xlsx` | All of the above as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). |
+| `state/manifest.json` | Per page: slug, PubPub page id, updatedAt, content fingerprint, first seen, last checked. Used to detect changes on refresh. |
+
+## Columns (`ohcp_interviews.csv`)
+
+| # | Column | Definition |
+|---|---|---|
+| 1 | Name | The interviewee's name as written in the page title on the site, unchanged except that invisible characters (U+FEFF, non-breaking spaces, trailing spaces) are removed. Suspected typos are kept and flagged. |
+| 2 | Recordings | Number of recorded interviews on the page (usually 1). Bonus videos are not counted (see below). |
+| 3 | Page URL | Canonical page URL on criminologystories.com. |
+| 4 | YouTube URL | `https://www.youtube.com/watch?v=ID` for the embedded video. The one self-hosted video has no YouTube URL (see the Videos file). |
+| 5 | Video Length (H:MM:SS) | Total length of the page's recordings. Each length comes from the YouTube watch page's own metadata (`lengthSeconds`). Never estimated. |
+| 6 | Interviewer(s) | Parsed from the caption under the video; several names in one recording are joined with "; ". |
+| 7 | Year | The recording year (see rule below). |
+| 8 | Keywords | The page's keywords paragraph, label removed, otherwise verbatim. |
+| 9 | Transcript Word Count | Spoken words only (see rule below), totalled across the page's recordings. Blank when the page has no transcript. |
+| 10 | QA Status | OK (passes every check), REVIEW (one or more flags), or UNREACHABLE. |
+| 11 | QA Notes | Flag codes separated by "; ". Definitions are in the QA_Report tab. |
+
+**Pages with more than one recording** (Recordings above 1): YouTube URL, Interviewer(s), Year and Keywords list one value per recording, in the order they appear on the page, separated by " | "; "none" marks a recording without that value. Video Length and Transcript Word Count are totals. The Videos file has each recording separately, with the ID slug#number.
+
+**Panels and bonus content are kept separate.** The Franco Ferracuti memorial panel, the Travis Hirschi student panel and the bonus videos on interview pages are not OHCP interviews per se, so they are not in the main table; they are listed in `data/ohcp_other_recordings.csv` (and the Other_Recordings sheet) for reference.
+
+Missing values are left blank, never 0 or guessed. Rows are sorted by name (case-insensitive), then URL. Text cells that begin with `=`, `+`, `-` or `@` are prefixed with an apostrophe to prevent spreadsheet formula injection.
+
+## Year rule
+
+Year is when the interview was recorded. If the transcript's opening lines (or the YouTube description) state a recording date, for example "Today is July 20, 2022" or "at the 2019 ACJS meetings", that year is used; otherwise the year in the caption is used. The YouTube upload date is never used. Every row where the caption year and the stated recording year differ is flagged YEAR_MISMATCH. One row (Roland Chilton) uses a documented override because its stated date is internally inconsistent; the reason is recorded in the QA report.
+
+## Word-count rule
+
+Counting starts after the line "Note: This transcript has been professionally proofread..." (or at the first speaker turn if that note is missing). Only spoken words are counted: speaker labels at the start of turns, anything in [square brackets] (timestamps, [laughter], [inaudible]), section dividers such as "PART 2", "INTERVIEW WITH ..." and "Bonus Material", and editorial notes are removed. A word is a run of letters or digits, joined across internal apostrophes and hyphens (`don't` = 1, `life-course` = 1, `1997` = 1). Pages with several recordings are counted section by section. A raw count of all transcript text is kept in the Videos file for checking.
+
+## How to cite
+
+> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-11-29) [Data set]. https://github.com/crimconsortium/criminologystories
+
+Please also credit the Oral History of Criminology Project (https://www.criminologystories.com/) as the source of the interviews.
+
+## Browse
+
+A view-only Google Sheet of the main table, for browsing: https://docs.google.com/spreadsheets/d/16GonuOX424ampQpwhTo7LO0kn2mITZDQ5JjFiJfkVYA
+
+## License
+
+The dataset (the tables and documentation in this repository) is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0); see `LICENSE` or https://creativecommons.org/licenses/by-nc-sa/4.0/. You may share and adapt it for non-commercial purposes, with credit, if you share your adaptations under the same license. The interviews themselves (videos and transcripts) belong to the Oral History of Criminology Project and are not covered by this license.
+
+## Contact
+
+Corrections and questions: consortium@crimrxiv.com

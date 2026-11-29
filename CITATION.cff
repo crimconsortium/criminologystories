@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and credit the Oral History of Criminology Project as the source of the interviews."
+title: "Oral History of Criminology Project: Interview Dataset"
+type: dataset
+authors:
+  - name: "CrimRxiv Consortium"
+    email: consortium@crimrxiv.com
+version: "v2026-11-29"
+date-released: "2026-11-29"
+repository-code: "https://github.com/crimconsortium/criminologystories"
+url: "https://www.criminologystories.com/"
+license: "CC-BY-NC-SA-4.0"
+keywords:
+  - criminology
+  - oral history
+  - interviews
+  - dataset

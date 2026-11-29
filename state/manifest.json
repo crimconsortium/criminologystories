@@ -1,0 +1,1289 @@
+{
+ "dataset": "Oral History of Criminology Project: Interview Dataset",
+ "source": "https://www.criminologystories.com/",
+ "data_date": "2026-11-29",
+ "generated": "2026-11-29T20:05:13Z",
+ "parser_version": "1.0",
+ "row_identity": "canonical slug (one row per interviewee page); recordings within a page are identified as slug + \"#\" + recording number in the Videos tab",
+ "fingerprint": "sha256 over page title, heading, and per recording: video ID, caption, keywords, transcript text",
+ "pages": {
+  "adrianraine": {
+   "slug": "adrianraine",
+   "page_id": "6ea535bf-dbac-4cec-8556-90157c8d4a2a",
+   "updatedAt": "2026-11-27T21:50:16.771Z",
+   "fingerprint": "ed3053fd9d88b059e172227d50dbbb5aab68e0b4643aedd96f10d4adffddd30f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "albertcohen": {
+   "slug": "albertcohen",
+   "page_id": "df02ca53-f409-4fea-a4b1-efe990481ad0",
+   "updatedAt": "2026-11-12T20:07:25.314Z",
+   "fingerprint": "35d2be0ca408802d429969eb9475a1d6a6f144cdcf1d2ea42363ca3de5029cb6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "albertreiss": {
+   "slug": "albertreiss",
+   "page_id": "9a73500d-c39a-4187-a045-7f371201e866",
+   "updatedAt": "2026-08-12T12:51:31.550Z",
+   "fingerprint": "134483cfa744c7c332f308ecbbe307d3069872a30c3c660cbc4fda67d1204f1e",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "alexrpiquero": {
+   "slug": "alexrpiquero",
+   "page_id": "94e0a39f-4a3a-40bf-a1d9-879e19972b0b",
+   "updatedAt": "2026-11-27T21:43:49.507Z",
+   "fingerprint": "64dd3226481417191bf240525b595e74eea9db4e96a6a951caa6fb655244e37e",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "alfredblumstein": {
+   "slug": "alfredblumstein",
+   "page_id": "8e731045-e02d-4b5e-a4bd-ad4c02ee6f14",
+   "updatedAt": "2026-11-12T19:57:26.661Z",
+   "fingerprint": "903ad894df2acfb109fc49b102861ec9310ebc26f59349cf5574c13b8d6a3647",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "alidavmerlo": {
+   "slug": "alidavmerlo",
+   "page_id": "7449133f-df37-4bce-ac3c-701e67aaa820",
+   "updatedAt": "2026-08-12T13:04:15.955Z",
+   "fingerprint": "0e280a3385d96c452a7972be06412e46a3c6d14000561c550ab027fea0391f61",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "alisonliebling": {
+   "slug": "alisonliebling",
+   "page_id": "8d652fd8-eed9-4916-8a3c-634cbf4e8e42",
+   "updatedAt": "2026-08-12T13:10:31.429Z",
+   "fingerprint": "755aa00daa287720c57e24e3088ed5c0715bdf4d683c9a1226b7c0666c4101a6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "anthonyplatt": {
+   "slug": "anthonyplatt",
+   "page_id": "ba185f67-6dc7-408c-be8a-687203c27ebe",
+   "updatedAt": "2026-08-12T12:55:21.615Z",
+   "fingerprint": "f86274596def423d961b7aab1b5b7c9ec44ec354865e86159ed3396e99f3ac12",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "austinturk": {
+   "slug": "austinturk",
+   "page_id": "ab7258be-4b95-4739-b479-77343dda563e",
+   "updatedAt": "2026-08-12T12:36:40.112Z",
+   "fingerprint": "33e2fe2dd4d6f382198d35d4326ce76a26e5e49d2c08924151d0c145635b7f41",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "brendandooley": {
+   "slug": "brendandooley",
+   "page_id": "3ec86bbc-fdf5-414c-baf0-4fa1ef28de55",
+   "updatedAt": "2026-11-27T22:03:07.664Z",
+   "fingerprint": "3225b5975dd6a1e60da170b788d7bb86fb1a0648919e9515a9efc725907e51b5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "candacekruttschnitt": {
+   "slug": "candacekruttschnitt",
+   "page_id": "89c9387e-b8bf-47f3-be1b-088680d13dd9",
+   "updatedAt": "2026-11-27T22:31:36.637Z",
+   "fingerprint": "90fe5eb0f036e6914eda67847129298aefcf93467eaa89da1f087e3996e8be9f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "cassia-spohn": {
+   "slug": "cassia-spohn",
+   "page_id": "180dcc9d-0d76-4c96-8e94-6f1ccac0c69f",
+   "updatedAt": "2026-11-29T19:14:48.427Z",
+   "fingerprint": "f81a42df71fe5a2f66beabd2066aba5ed4848bd1ac3709d2c8febeda8f960b02",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "cathy-spatz-widom": {
+   "slug": "cathy-spatz-widom",
+   "page_id": "2af1592a-ef4c-4283-b539-7987ae2110e1",
+   "updatedAt": "2026-11-22T18:02:18.834Z",
+   "fingerprint": "2b2de22c709115c6f2e81a7800c092bd2d301d34a6055d62563a5ea5a0429052",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "charlesrtittle": {
+   "slug": "charlesrtittle",
+   "page_id": "c486e691-671e-4def-9051-60b8bdfa8d98",
+   "updatedAt": "2026-11-29T19:08:27.217Z",
+   "fingerprint": "c1f0550358b9ad97c1e6fb10ebaee95c27d91b3614e9e14b733819028b6fd43c",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "charleswellford": {
+   "slug": "charleswellford",
+   "page_id": "0cf57e7a-b68c-40ed-8ba8-9741b8497bd9",
+   "updatedAt": "2026-11-12T20:49:19.747Z",
+   "fingerprint": "cc85838b66ae35eb044c5e4dbbb0d4eff056655ab64bc73314bfa2af991b0fbc",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "cherylmaxson": {
+   "slug": "cherylmaxson",
+   "page_id": "d4061999-2297-4ca7-b0c9-5b2c736eeb94",
+   "updatedAt": "2026-08-12T13:06:08.913Z",
+   "fingerprint": "d5589bb9e44b375f452cfdd6f453b06acd44b5c4217d693b77bfab2493a3ccfb",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "christopheruggen": {
+   "slug": "christopheruggen",
+   "page_id": "68676db1-003e-451b-8cb3-3a49a5c8ed3c",
+   "updatedAt": "2026-08-13T16:00:23.534Z",
+   "fingerprint": "b4337721714df772763c01acffbc7bca08e965ed3d45fe9bfa55a92d27e5046a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "craighemmens": {
+   "slug": "craighemmens",
+   "page_id": "0767ec97-17fa-4deb-aa3d-63ebfbf91d65",
+   "updatedAt": "2026-11-22T17:56:15.997Z",
+   "fingerprint": "f9d8fa931898bea32278713c14e5c0423981a73e30df6b6242835c9c1ff99a1b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "crayjeffery": {
+   "slug": "crayjeffery",
+   "page_id": "e9848b88-0b81-4d68-9cdc-8614ea684397",
+   "updatedAt": "2026-11-27T21:01:09.618Z",
+   "fingerprint": "73c3736cf689453f94f0508318825ac7e3bba22e117c8a192c2f64e2e55b108d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "cronaldhuff": {
+   "slug": "cronaldhuff",
+   "page_id": "07b9b430-5675-4e2e-ad9d-8c6dbbcdb840",
+   "updatedAt": "2026-08-12T13:22:18.869Z",
+   "fingerprint": "1133e1cc75af196702b720eafd2a77234faac688290f19f45d3dd33b07d86178",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "danglaser": {
+   "slug": "danglaser",
+   "page_id": "c5447386-d633-4908-aad7-1f0f94d4a0df",
+   "updatedAt": "2026-08-12T13:29:33.809Z",
+   "fingerprint": "77c4f17529d8d886e4a11c78616a64c365b574162a8875ee013b1ba12907f664",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "danielnagin": {
+   "slug": "danielnagin",
+   "page_id": "0ec30114-d19e-4eb7-806f-8461509ddb20",
+   "updatedAt": "2026-11-27T21:52:14.020Z",
+   "fingerprint": "9c89f7c9f328d6bb7d31fb39fa54e5909ddaf68b913a92fc5a9c1080984947c5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "danmears": {
+   "slug": "danmears",
+   "page_id": "44e3abc4-e387-428c-89d6-744cb1f08e6e",
+   "updatedAt": "2026-11-27T21:58:24.013Z",
+   "fingerprint": "10c6c807eae0f126e8ad6b8f768f32de4d02f26005eff157f99984cbc073ab7a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "davidfarrington": {
+   "slug": "davidfarrington",
+   "page_id": "1e62d610-baa8-4ab3-9e6a-3492766861a5",
+   "updatedAt": "2026-11-12T20:29:37.173Z",
+   "fingerprint": "8d19a0a8777acf70da435c9410a461a845439416578b0ee574b4331b2efc4a5f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "davidfgreenberg": {
+   "slug": "davidfgreenberg",
+   "page_id": "bd209249-b5e4-43d2-a7a7-c8aa1e73b715",
+   "updatedAt": "2026-08-12T13:27:19.897Z",
+   "fingerprint": "1389957bb1cc351d2c47a98c373267b6f2fbb6c133e3d391a781dd8c04c63969",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "davidlcarter": {
+   "slug": "davidlcarter",
+   "page_id": "34cd67ff-9858-4b32-a247-b777aed7a967",
+   "updatedAt": "2026-08-12T14:17:23.024Z",
+   "fingerprint": "618ef4d26933763a979b15821f0f0b92b0110cc11fdbfe378ffbc141a7088ae3",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "davidmcdowall": {
+   "slug": "davidmcdowall",
+   "page_id": "a8c1c7e1-1c90-45ff-afaf-b3376b2ec73a",
+   "updatedAt": "2026-08-13T15:31:30.530Z",
+   "fingerprint": "83f54752203b75536c24d1a2dff02eb2bbb4f2ae7d136d89a0b4387f22ded007",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "davidweisburd": {
+   "slug": "davidweisburd",
+   "page_id": "d4474d3a-5f8d-485b-b55e-eeaa209c54d2",
+   "updatedAt": "2026-08-12T12:31:13.068Z",
+   "fingerprint": "6a7da2690221b9d749c705498c838ae823e1b091b27ce03cfe44710f16a14c17",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "delbertelliott": {
+   "slug": "delbertelliott",
+   "page_id": "8e4c5453-1896-42fe-8d32-bf7b3373a38d",
+   "updatedAt": "2026-11-12T20:17:35.501Z",
+   "fingerprint": "f1211c3414a8e2e2b5d043883fa494176c8e8a0fce1e963c2f93578162378b67",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "denisegottfredson": {
+   "slug": "denisegottfredson",
+   "page_id": "03c6f044-8989-436a-b812-d6c23bb76d3d",
+   "updatedAt": "2026-08-12T13:29:02.753Z",
+   "fingerprint": "54d4dadb8e0d126338945d5b7efbaaf714eb750b3a40e40f91d12f049be7a2b5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "dinasiegel": {
+   "slug": "dinasiegel",
+   "page_id": "ef8a1644-2868-4685-b0f4-09ed636e03de",
+   "updatedAt": "2026-11-27T22:44:04.819Z",
+   "fingerprint": "86cacfecc210fab8e02610365d94898e3e113f473d671e05f711efe70989a9a4",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "donaldblack": {
+   "slug": "donaldblack",
+   "page_id": "debc0999-84b4-48b8-b7d8-eb6578263630",
+   "updatedAt": "2026-08-12T14:22:06.914Z",
+   "fingerprint": "e091f42834002e03708d201e03a98a0ddc8c1fe6d67312fca59875872a183b51",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "donalmacnamara": {
+   "slug": "donalmacnamara",
+   "page_id": "f5517d4e-b68e-4325-a391-df2ae465387d",
+   "updatedAt": "2026-11-29T19:16:35.855Z",
+   "fingerprint": "36defc103c485e428e5f1f25dab39f2cd637c8f5aba1daab7d7c2349826c7aab",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "dongottfredson": {
+   "slug": "dongottfredson",
+   "page_id": "61f891c4-a47c-4209-8339-1f848b9a053c",
+   "updatedAt": "2026-11-27T21:54:27.122Z",
+   "fingerprint": "7e24c66d2ef1882f70e718ff5064f791b3c862217f93a77f3b00ac34e4c9026a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "dorothybracey": {
+   "slug": "dorothybracey",
+   "page_id": "31cadba8-c8c7-40cf-bbb9-af50e82305f6",
+   "updatedAt": "2026-08-12T14:19:43.194Z",
+   "fingerprint": "8db183e6a2cc2b7116f5ab673f16de0cafdc206969cfde7ce916f2fa813e3131",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "dwayneosgood": {
+   "slug": "dwayneosgood",
+   "page_id": "852fd6a1-3531-49cc-8c56-fcf8c4244573",
+   "updatedAt": "2026-08-13T15:46:27.177Z",
+   "fingerprint": "2b83485b84a622e6eaf4a0ab2a15990ab94c6a298ca683d38118953c4c6124f2",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "edwardlatessa": {
+   "slug": "edwardlatessa",
+   "page_id": "fbc9f355-2bee-4607-bea0-e59f74479902",
+   "updatedAt": "2026-08-12T13:14:00.877Z",
+   "fingerprint": "a5eff1eef37517fdb561cdaf7c30a9268895bca0109f7f9ff7d0803287eca362",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "elenalarrauri": {
+   "slug": "elenalarrauri",
+   "page_id": "c32d5707-7235-4b9e-bbf9-8f8ad51b497b",
+   "updatedAt": "2026-11-27T22:41:07.739Z",
+   "fingerprint": "5ae3b04873ee5d324cd53c6289005667f382fe8bde82646f4f64f2cdd36f152b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "emarkwarr": {
+   "slug": "emarkwarr",
+   "page_id": "ff1acad3-a9a0-4d7e-96d4-2fdb3065279e",
+   "updatedAt": "2026-08-12T12:32:54.032Z",
+   "fingerprint": "3ac91772ea7df311a4b31b82765b1979e2ee4a26e460aa91c3a8239050d66e18",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "ernestosavona": {
+   "slug": "ernestosavona",
+   "page_id": "93c73d04-40cb-444c-b156-1d8c8c42d03b",
+   "updatedAt": "2026-08-12T12:49:51.876Z",
+   "fingerprint": "6514454d366f8b41bb5841fe0c8b5f30d6dd8b882e293bcd57572f20e217ad00",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "finnaageesbensen": {
+   "slug": "finnaageesbensen",
+   "page_id": "f3ceaa96-7003-479a-a037-e1ed3c81b760",
+   "updatedAt": "2026-11-27T22:09:49.749Z",
+   "fingerprint": "242026f658a0b264bce16ccf927ecc3fd3a92fb9a360343a3353b26b561e91c5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "francistcullen": {
+   "slug": "francistcullen",
+   "page_id": "353f2b7d-80f1-4c39-bc31-3234891fab35",
+   "updatedAt": "2026-11-27T22:11:24.308Z",
+   "fingerprint": "7ced159d651fdaa6e9084b7ace49ec0334dbcc9ccf7cc6e4811b706474176d42",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "frankehagan": {
+   "slug": "frankehagan",
+   "page_id": "af1ab0b5-a56d-4822-b10e-0fd45b18083f",
+   "updatedAt": "2026-08-12T13:26:29.094Z",
+   "fingerprint": "01b6505f008131be2f6f2287001214565b06ad0d4fd5ddb61e74dfda61b900de",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "franklinzimring": {
+   "slug": "franklinzimring",
+   "page_id": "4f931e2a-a2df-4897-ae7c-194f5a6ae0ef",
+   "updatedAt": "2026-08-12T12:19:01.678Z",
+   "fingerprint": "cbec3df4c1a36d91fda46f1250a4e5ea5fabe3df4e323240c0951fa376e0a8db",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "frankscarpitti": {
+   "slug": "frankscarpitti",
+   "page_id": "7f366e57-5e96-4c58-b7c5-1a8152b3abd3",
+   "updatedAt": "2026-08-12T12:49:33.666Z",
+   "fingerprint": "e9387982945c7fc62ad1826326c94afe3304d621bbaffc681ed0b3bea8dd4a7a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "fredaadler": {
+   "slug": "fredaadler",
+   "page_id": "082907e2-91cd-4d36-88ab-9f72d84a745c",
+   "updatedAt": "2026-11-22T17:38:57.180Z",
+   "fingerprint": "c51b4bdde6abfce8ed0251a5626b46b319f2276f981fb1c615b517438bcf3345",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "garycordner": {
+   "slug": "garycordner",
+   "page_id": "601a7275-1ce3-4980-84a4-3ea2eb22f640",
+   "updatedAt": "2026-08-12T14:06:20.016Z",
+   "fingerprint": "f0dac7e7902f8e1aa4de9d4c96e552c83e7bae5677a36d799b26902bb39be3e6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "garyjensen": {
+   "slug": "garyjensen",
+   "page_id": "50a7c1cc-9630-49ca-8d68-9e9b4ab4303b",
+   "updatedAt": "2026-08-12T13:19:42.925Z",
+   "fingerprint": "13cd0baf53314825c2a4b14125d57809ec51c44887bc00b74e6cb10983f17535",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "garylafree": {
+   "slug": "garylafree",
+   "page_id": "4290fce1-1754-41cb-ad91-5db6de28a9aa",
+   "updatedAt": "2026-08-12T13:15:00.413Z",
+   "fingerprint": "69c183b2a0f997ab26318570bc3949e3abe456f31e64e99a989ec10159fcde9c",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "gennarofvito": {
+   "slug": "gennarofvito",
+   "page_id": "bb2560fb-8e01-42ee-8678-30d7474906b8",
+   "updatedAt": "2026-11-27T22:12:44.044Z",
+   "fingerprint": "1e1c6224941d9f9a542ed88b33bc6a0e03bd57f6a02b032215d944fcda82cb40",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "georgefelkins": {
+   "slug": "georgefelkins",
+   "page_id": "bb8816f2-0aba-4a67-bb8b-40e43f0629c1",
+   "updatedAt": "2026-08-12T14:00:44.597Z",
+   "fingerprint": "12e9a2df0376e19fe73f6cd13ada96ce55eeaff0bcfcef19417f2d0e5b6ff212",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "geraldwlynch": {
+   "slug": "geraldwlynch",
+   "page_id": "18c8c2ac-5295-4440-b317-6b46bddaa0d4",
+   "updatedAt": "2026-08-12T13:08:47.942Z",
+   "fingerprint": "41f93a07668d960c5a9611217b2cf3b09e93d703b6a007644063fec17f509496",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "gerhardowmueller": {
+   "slug": "gerhardowmueller",
+   "page_id": "6492f1b7-7f70-42a1-8dc0-da8e9ff30806",
+   "updatedAt": "2026-11-29T19:06:19.478Z",
+   "fingerprint": "e80e6b332c97e061019642860bef0d960ca2376622f342c55fe42998ab6cb434",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "gilbertgeis": {
+   "slug": "gilbertgeis",
+   "page_id": "1bec28a0-61d3-4b21-9ebf-0830628b1c21",
+   "updatedAt": "2026-08-12T13:32:54.303Z",
+   "fingerprint": "7607fe11481862dc09ea4f40a539eccacf28e163fd8106e8df76db122cfeb26d",
+   "recordings": 2,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "greggbarak": {
+   "slug": "greggbarak",
+   "page_id": "7fefcf3c-d404-4076-a25b-637ed8baafd0",
+   "updatedAt": "2026-08-12T14:25:13.068Z",
+   "fingerprint": "7dba2c24ee64642dd56ab80ffe8632cf07451bf3e5203f4d1739f841e8c6f821",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "greshamsykes": {
+   "slug": "greshamsykes",
+   "page_id": "69c378b5-76d8-4d54-94fa-a37c778f3dde",
+   "updatedAt": "2026-08-12T12:42:16.831Z",
+   "fingerprint": "f5a76654294a77280801b0bc84783f302960ce09bb1ecb559fccf51141ed3bbe",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "hansjurgenkerner": {
+   "slug": "hansjurgenkerner",
+   "page_id": "5efe0ec4-f51e-4a9d-8005-d9a37a83ef67",
+   "updatedAt": "2026-08-12T13:18:09.199Z",
+   "fingerprint": "f9c167740334d3e50746b3164d39497445f13a9c51332a5e5d58cd6488cf1f0b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "harryallen": {
+   "slug": "harryallen",
+   "page_id": "7d5d4911-9355-42ca-a1e4-68effcdb0d08",
+   "updatedAt": "2026-08-12T14:26:30.740Z",
+   "fingerprint": "ce0c92dd327ef65d7cc65bcbf32d6db9c0afa32ab31b30aba8208c2ae01b9281",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "henrypontell": {
+   "slug": "henrypontell",
+   "page_id": "9348de5f-03c7-470d-9321-b4dc67849875",
+   "updatedAt": "2026-08-13T15:53:03.664Z",
+   "fingerprint": "014d742a988b764af74e22fed831db94152ce62c90d951bd9fa92868778102f0",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "howardbecker": {
+   "slug": "howardbecker",
+   "page_id": "509cebbd-f39f-444c-8eac-b2197c846d34",
+   "updatedAt": "2026-11-27T21:42:06.082Z",
+   "fingerprint": "684f8ac57a3950ed47833b2f347c11917fe1791d3e7e4654855d2623dd34a19d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jackpgibbs": {
+   "slug": "jackpgibbs",
+   "page_id": "9bdb1e1d-1d5b-4a3c-9df4-55c2c7b47de7",
+   "updatedAt": "2026-11-27T21:56:43.318Z",
+   "fingerprint": "82e37ff04f32ed5683d72186ba696536918625940539efbeb53ce5d9fcf05361",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jacksontoby": {
+   "slug": "jacksontoby",
+   "page_id": "7836ac74-465e-4507-a4dd-546081c45df6",
+   "updatedAt": "2026-11-12T20:47:04.072Z",
+   "fingerprint": "101caab26141304e068f7573f9517c2a9debea4dcccdb67a7a1e70ce310e5078",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jamesinciardi": {
+   "slug": "jamesinciardi",
+   "page_id": "690a627e-16a3-42a9-a63a-aa5e69537c00",
+   "updatedAt": "2026-08-12T13:21:57.399Z",
+   "fingerprint": "273e0a15000e79a3db8cd09e428760bfb27de0b46143dd72141bda673ec94899",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jameslynch": {
+   "slug": "jameslynch",
+   "page_id": "8938581a-4bfe-4e5c-a779-257628bcdb1a",
+   "updatedAt": "2026-08-12T13:08:25.894Z",
+   "fingerprint": "58cf788795ac85e6d0ab88c21f54ec37c36295cb7c56ac5002f6b708d398fd75",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jamesshort": {
+   "slug": "jamesshort",
+   "page_id": "6a401fea-a6e9-41ad-84a8-c32bc21925d4",
+   "updatedAt": "2026-08-12T12:46:42.025Z",
+   "fingerprint": "49a59932f9f359a79706df36d6baef7637dc16f82d4b2eaac2a148f60007fa02",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "janetlauritsen": {
+   "slug": "janetlauritsen",
+   "page_id": "1fc2c411-4116-41e9-bbe4-12ccc295ceed",
+   "updatedAt": "2026-11-12T20:32:05.243Z",
+   "fingerprint": "a029bb07af7d146bd99422f5255069764b07a1483095a54e26ad1ef391b2a5db",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "janvandijk": {
+   "slug": "janvandijk",
+   "page_id": "de7e8942-d0af-4ac4-801f-590a1cf5c47e",
+   "updatedAt": "2026-08-12T12:35:01.095Z",
+   "fingerprint": "e047f447094624f208368696b6ef50b7330359ed5ade0a8c396815e88d144781",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jefferytwalker": {
+   "slug": "jefferytwalker",
+   "page_id": "e2465d91-d97b-4834-bb68-b5e87b51be1a",
+   "updatedAt": "2026-08-13T15:39:20.575Z",
+   "fingerprint": "4b25332b84099b6c7ecb8b4a13c143b0f129f966edd0aa352a8478a7ca5c7fba",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jmitchellmiller": {
+   "slug": "jmitchellmiller",
+   "page_id": "94a5ede1-f271-461e-8866-8b3009ec0670",
+   "updatedAt": "2026-11-22T18:10:43.395Z",
+   "fingerprint": "df62e3adb935a53846756b4d17c14a6f06f69d9b0192d084ab6ef3132c76c466",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "joachimsavelsberg": {
+   "slug": "joachimsavelsberg",
+   "page_id": "5421fb1b-79d6-432e-8934-b988475cafec",
+   "updatedAt": "2026-08-12T12:50:07.351Z",
+   "fingerprint": "ff75d9137baa565eb2d6976db5a6c978c1c387ad1880c128d0d78eec55176b57",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "joanmccord": {
+   "slug": "joanmccord",
+   "page_id": "a0ee3405-51c2-43f2-bb46-92ddf2536665",
+   "updatedAt": "2026-08-12T13:05:18.157Z",
+   "fingerprint": "365f5f052c6fbc86617782288ac4ce24405838fec365925c183f192619114106",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "joannebelknap": {
+   "slug": "joannebelknap",
+   "page_id": "28435363-2cb9-486e-ac31-3d57ac744a32",
+   "updatedAt": "2026-11-10T18:07:24.740Z",
+   "fingerprint": "f4fe203a14cb54d759be7b7a36cfe045406ebe695bae9b91e3e07ca3aaf7044f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "joanpetersilia": {
+   "slug": "joanpetersilia",
+   "page_id": "8b0a6f4c-6ef0-4cee-966d-8b9297b3cbcf",
+   "updatedAt": "2026-11-12T20:44:53.554Z",
+   "fingerprint": "4d27337e5d1002cd9c83fb94a5f0070508e1ece0e3149b93cc2bc6392d20314d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "johnbraithwaite": {
+   "slug": "johnbraithwaite",
+   "page_id": "429fae19-5cc6-4cd0-9ffd-4d982e5be737",
+   "updatedAt": "2026-11-12T20:00:00.314Z",
+   "fingerprint": "89e1b86cea42b802de947dd181d80fca5490a86f4ed25351d73773241f3bfca2",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "johnconley": {
+   "slug": "johnconley",
+   "page_id": "df5687b3-cadf-4862-9526-53c51ae85895",
+   "updatedAt": "2026-08-12T14:07:23.754Z",
+   "fingerprint": "c981ad5bf03bfc44a80e205fec15921b07e16964c5a96080dd18a19191cb18b8",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "johnhagan": {
+   "slug": "johnhagan",
+   "page_id": "d60cba31-8596-4696-9595-99d30d449db6",
+   "updatedAt": "2026-08-12T13:26:11.199Z",
+   "fingerprint": "cb99cc63550b63fc28f92551ba550877bbc85a7f10404b304954353392a065c8",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "johnlaub": {
+   "slug": "johnlaub",
+   "page_id": "80f05aae-cc1f-4594-abc0-13a931bb73ad",
+   "updatedAt": "2026-08-12T13:13:20.073Z",
+   "fingerprint": "4e457b9c13b55f8809dff6f4cc4ef6e2aaafaa96224f5bb27f0a0832ffd675f6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "jonathansimon": {
+   "slug": "jonathansimon",
+   "page_id": "f3c0648f-b361-4bde-8ad4-3ba571f59789",
+   "updatedAt": "2026-08-12T12:45:20.348Z",
+   "fingerprint": "5a9a2395fc50f282771b5f54834c71fcca4c9837e979c03f2a59527ffad93552",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "juliusdebro": {
+   "slug": "juliusdebro",
+   "page_id": "38b92cad-0584-4613-99f4-32418fc87910",
+   "updatedAt": "2026-08-12T14:05:02.109Z",
+   "fingerprint": "c9334c14b16299f6c01a7b2b0583511a950bf1e41791830641cd4a41e140f40b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "karenheimer": {
+   "slug": "karenheimer",
+   "page_id": "6d95c7f2-fb43-4490-9960-ca42c88cc554",
+   "updatedAt": "2026-08-12T13:25:42.605Z",
+   "fingerprint": "c28dffa3d914e0013def18b6ac2629079b9691e3d313097da77cd7c17262da29",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "larryhoover": {
+   "slug": "larryhoover",
+   "page_id": "2f5fdc3e-9741-4d1b-9c52-346535bd88ce",
+   "updatedAt": "2026-08-12T13:22:42.630Z",
+   "fingerprint": "f29a13243f6c2c05f39f24249d2f0a89c8f28e04b42a1964e1fc32d9f128a6be",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "lawrencewsherman": {
+   "slug": "lawrencewsherman",
+   "page_id": "00e956c9-c4b5-4a37-9d1a-04f179ca2af2",
+   "updatedAt": "2026-08-12T12:47:05.908Z",
+   "fingerprint": "9a7331312abba0eca4966c0479cd1e745d3fb70052f99cbb56bb42cd09aa1a53",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "leonradzinowicz": {
+   "slug": "leonradzinowicz",
+   "page_id": "36920b0c-5a69-4dae-80ae-8536dff30504",
+   "updatedAt": "2026-11-29T19:01:30.682Z",
+   "fingerprint": "e5dec8f7bcb09c5d4c54834303300b78c493bcde37cc0b123f6d0636983420ab",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "lorrainemazerolle": {
+   "slug": "lorrainemazerolle",
+   "page_id": "678147d1-0592-47bf-a978-253648958e32",
+   "updatedAt": "2026-08-12T13:05:36.756Z",
+   "fingerprint": "6f792fdcb2686b9f1e80c145b93da1b0ba569badb5cebe8a876e200ac020a42a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "malcolmfeeley": {
+   "slug": "malcolmfeeley",
+   "page_id": "571e1288-a262-40db-9db0-7a56438dea05",
+   "updatedAt": "2026-08-12T14:01:00.326Z",
+   "fingerprint": "8eb46d3891f5b749207aff8f2476e8f37489990135cd06305819346edaafe017",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "malcolmwklein": {
+   "slug": "malcolmwklein",
+   "page_id": "820c18a7-ed2e-42d8-8829-825cc5c2f76d",
+   "updatedAt": "2026-08-12T13:17:31.332Z",
+   "fingerprint": "18933d5d7e8cbf71be5689e5c9ab54138c65d7b4cee4130ba00c671d90cd6586",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marcusfelson": {
+   "slug": "marcusfelson",
+   "page_id": "56d8e390-8b3b-46ea-b974-57e73a081776",
+   "updatedAt": "2026-08-12T13:34:33.397Z",
+   "fingerprint": "1377fd50a6039060d9ec775c8dab54a5352bbfa7fba1c0c5bfff270146709c8b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "margaretazahn": {
+   "slug": "margaretazahn",
+   "page_id": "b50b735e-a830-4a8a-a9bc-8a3174c9d517",
+   "updatedAt": "2026-08-12T12:26:21.744Z",
+   "fingerprint": "75da4c9aafe1c54780003a924ea9ad242ae17dfd56fed1e2ea9dfa020520badc",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "margaretshaw": {
+   "slug": "margaretshaw",
+   "page_id": "b85db086-f09f-49e3-9937-387d6b6e1ee7",
+   "updatedAt": "2026-11-27T21:48:55.218Z",
+   "fingerprint": "ea2d206e822c6c5d1620988197dc59a9a884337f9b8e2c09a202eb0a0d3906da",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marjoriezatz": {
+   "slug": "marjoriezatz",
+   "page_id": "87630ada-ebf4-4e24-8497-6d58d4c7fed4",
+   "updatedAt": "2026-08-12T12:25:02.905Z",
+   "fingerprint": "8c73ea193ba97953c76b9d1d5567e6efcc8ac5a8f784687c4bf141f03607b10a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marshallclinard": {
+   "slug": "marshallclinard",
+   "page_id": "281b767d-2201-495b-83ea-4c8987c94825",
+   "updatedAt": "2026-11-29T20:01:13.715Z",
+   "fingerprint": "22cf9ef5ae0c81cd8d913d2143dcb438fb8fbf94e684179e4ac9a379659efac8",
+   "recordings": 2,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "martin-schwartz": {
+   "slug": "martin-schwartz",
+   "page_id": "17f223f2-72e8-41ef-b6ff-caa5f294a6e7",
+   "updatedAt": "2026-11-27T22:14:18.615Z",
+   "fingerprint": "fb01ea5ec137fd75b8d8171130b29f65983cd95243606b290b80b4429362257c",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "martinkillias": {
+   "slug": "martinkillias",
+   "page_id": "29bc1fd2-a4fd-498c-8302-28b66bc5b112",
+   "updatedAt": "2026-08-12T13:17:53.742Z",
+   "fingerprint": "2f0a9d74e44aa92386f777cc880217cea4aa45bd123e98900c10e1df27f83229",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marvinkrohn": {
+   "slug": "marvinkrohn",
+   "page_id": "dc71b4cd-cdbd-44ce-8afa-d1a168948b7d",
+   "updatedAt": "2026-08-12T13:15:53.584Z",
+   "fingerprint": "dbca30389fc4205a7228d806e2786d06b8f445d60e8ceebe485d9f171adf5bbe",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marvinwolfgang": {
+   "slug": "marvinwolfgang",
+   "page_id": "85a6897b-6d5e-4a06-8a73-7e5483a71221",
+   "updatedAt": "2026-08-12T12:27:30.816Z",
+   "fingerprint": "698c5292fdce84aa97d41b3d3d730dfffa28e6ac31246b7e136ec8be6926c335",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "marystohr": {
+   "slug": "marystohr",
+   "page_id": "b41ea3ba-152a-4b0f-9c59-eb5153f4e72b",
+   "updatedAt": "2026-11-27T22:15:33.140Z",
+   "fingerprint": "1b0273c7e8c3fdb0573f51993f83d11e12bb05ae5a363088fd1b84bfb378b7af",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "matthewdelisi": {
+   "slug": "matthewdelisi",
+   "page_id": "3cc46994-e926-4356-87d3-83f27247f508",
+   "updatedAt": "2026-08-12T14:04:02.254Z",
+   "fingerprint": "98411694c683cbc3da9a41bbcaa16af87fc60f2765a490adc14624617681fd60",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "mattijoutsen": {
+   "slug": "mattijoutsen",
+   "page_id": "bce1314a-543e-4b9f-8f8c-673bbc44c35b",
+   "updatedAt": "2026-08-12T13:18:51.295Z",
+   "fingerprint": "c1c2e0225780c7415112a24614ef9d622600c7467ef070c0997a1e824a930aa2",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "medachesneylind": {
+   "slug": "medachesneylind",
+   "page_id": "2392e7af-e36a-4536-bc5c-bad81f01a73c",
+   "updatedAt": "2026-11-29T19:13:56.163Z",
+   "fingerprint": "b4d31d951a04698d895c5ff28d3e1f72eb81d0f7b7080634afb08a2b9b36f79e",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "merrymorash": {
+   "slug": "merrymorash",
+   "page_id": "09a1fd0d-e9a7-4c15-9b66-bdb0bcff749b",
+   "updatedAt": "2026-11-27T22:16:39.155Z",
+   "fingerprint": "4aff05daa29d8fb10449e0d122f7025dcc48ece3a3d5f3da275b59b9d5ee5b0c",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "michaelgottfredson": {
+   "slug": "michaelgottfredson",
+   "page_id": "334856bc-9296-4dc1-96fb-31cfbe6b8ad5",
+   "updatedAt": "2026-08-12T13:28:18.987Z",
+   "fingerprint": "5b66f44b4b99f012c7268d6853ca54ce51d900f7d7224ae9fbeea0736c1370ee",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "michaellbenson": {
+   "slug": "michaellbenson",
+   "page_id": "dfe9d817-7e52-47af-a872-9c26360f1c2d",
+   "updatedAt": "2026-08-12T19:50:43.730Z",
+   "fingerprint": "e5009763d9b366cbb45958ba20dc70317d40046bbd74885784383dc9d9643173",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "mikloslevay": {
+   "slug": "mikloslevay",
+   "page_id": "7f1d5263-f594-41a0-a566-50df1f6ef911",
+   "updatedAt": "2026-08-12T13:12:30.108Z",
+   "fingerprint": "3b49ac0018c20602e7d31f68b06ed8a0793ab4ccc6da886721026cfff44f9c11",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "nealshover": {
+   "slug": "nealshover",
+   "page_id": "636d80c0-54c3-4466-b47e-e2c266e86c50",
+   "updatedAt": "2026-08-12T12:46:24.723Z",
+   "fingerprint": "7a26f188e1fb02e1a7749a565f6e4533ae568a22013bb7744e4ae749dfe2215b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "nicolehahnrafter": {
+   "slug": "nicolehahnrafter",
+   "page_id": "e52b62d4-7af8-4622-b114-3d1f56aee4fe",
+   "updatedAt": "2026-08-12T12:52:26.321Z",
+   "fingerprint": "1955d8ab1943d319226f80a271de173eb057ef374cade1557ae3885f8b4c2836",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "normcarlson": {
+   "slug": "normcarlson",
+   "page_id": "8a4827fb-b09c-49f4-afea-567f40dd88f3",
+   "updatedAt": "2026-08-12T14:17:47.537Z",
+   "fingerprint": "cd070b18d8fe7f10a82cd92fd8918f70f3ca2b018e23b91e9b99f0a1817f4e9d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "norvalmorris": {
+   "slug": "norvalmorris",
+   "page_id": "36e07c2d-83c9-457f-85f1-430926334d7d",
+   "updatedAt": "2026-08-12T12:59:41.529Z",
+   "fingerprint": "f88f635ee222b03e10cf0107fd745c756d2af28c7a20e686eaea0bf7346c9d0f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "peggygiordano": {
+   "slug": "peggygiordano",
+   "page_id": "70ebf307-183b-4998-a3b5-7fd7c1585359",
+   "updatedAt": "2026-08-12T13:30:00.484Z",
+   "fingerprint": "481b552c3929d2fea2b3ed6ab1b5f82893407fcfa64dd3a2805af1b38f8ce53d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "peterbenekos": {
+   "slug": "peterbenekos",
+   "page_id": "7bff7e5c-0ac6-4955-aac8-ffb1a7b0075a",
+   "updatedAt": "2026-08-12T19:48:30.619Z",
+   "fingerprint": "173aee0cafc50ba2fabfc6c8f4479dd6b98b2c58f706ad3853ef19694b3f56cc",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "peterreuter": {
+   "slug": "peterreuter",
+   "page_id": "69d658c9-ab7d-48fa-a75d-82c514eeb201",
+   "updatedAt": "2026-11-27T22:18:27.059Z",
+   "fingerprint": "066683a581c1e71f22c861cd0850e3cf20c279dc59dcf6306b82de18c062f8e7",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "philipjcook": {
+   "slug": "philipjcook",
+   "page_id": "572da738-504e-441b-82a7-6acc2300292f",
+   "updatedAt": "2026-08-12T14:06:43.537Z",
+   "fingerprint": "f187ca6a65673818fe750d468cd0ce5b97c4e533f8fc8d1c234a59b116e26fe0",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "ralphtaylor": {
+   "slug": "ralphtaylor",
+   "page_id": "733e00fb-c3a9-4724-bc5c-972e2b8d6b68",
+   "updatedAt": "2026-08-13T15:58:46.331Z",
+   "fingerprint": "717fb1c429306add52a21c3aad383cd45d4f27896c71a83b27d43c6c232117b6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "ramiromartinezjr": {
+   "slug": "ramiromartinezjr",
+   "page_id": "0aa8e568-6298-44f0-abf1-af22c5df91b4",
+   "updatedAt": "2026-08-12T13:07:19.688Z",
+   "fingerprint": "d5e5a4b08ddd4712b3f384a70117e5d32eeaa63bf17d49b2e6a5b3d9c6e47d2b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "richardbennett": {
+   "slug": "richardbennett",
+   "page_id": "4155fa5b-61da-474c-9334-6e9fccddcc41",
+   "updatedAt": "2026-08-12T14:22:52.033Z",
+   "fingerprint": "85d620168a04868621445af2767c0b7992a844274be523ab5c6831490f1e87f5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "richardfelson": {
+   "slug": "richardfelson",
+   "page_id": "fa49a0d2-37c2-48a7-b22c-2f933a5f092b",
+   "updatedAt": "2026-08-12T13:34:06.734Z",
+   "fingerprint": "6c59ead9aa999e6c2dde9c2033021f2d3b53e661842f9342c9a53365cce65f43",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "richardquinney": {
+   "slug": "richardquinney",
+   "page_id": "2032023f-bd28-4ca4-8641-b98e5c11e2cc",
+   "updatedAt": "2026-11-27T21:55:30.654Z",
+   "fingerprint": "d414d2c1444ed4381607f149e58c8d6c55947968a7c8fd2be664ad47e67d1817",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "richardrosenfeld": {
+   "slug": "richardrosenfeld",
+   "page_id": "37703c66-38a7-4c71-9f7f-e444003c75f9",
+   "updatedAt": "2026-08-12T12:50:21.778Z",
+   "fingerprint": "a7bf87b889332f324c4e6b49dd66b62773d5be50ffe2030f0405ef8ac7ac5bcf",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "robertagnew": {
+   "slug": "robertagnew",
+   "page_id": "2695639d-5e13-4256-b839-216a83e216ff",
+   "updatedAt": "2026-08-12T14:27:18.564Z",
+   "fingerprint": "69cdcb08f5d5d6808ce3f46bbe325ba52464b09b38bc0d429abe02ee2423c6a1",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "robertbohm": {
+   "slug": "robertbohm",
+   "page_id": "0e1ce5c2-3403-4859-9029-b4a99f0a41a2",
+   "updatedAt": "2026-08-12T14:20:04.071Z",
+   "fingerprint": "806c56fa467fb7da30b44f46ea22929df3892e6dcd7a28b25db151898ab47fe6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "robertbursik": {
+   "slug": "robertbursik",
+   "page_id": "c8702b0c-85c4-40e1-adc4-c392b9575f6d",
+   "updatedAt": "2026-11-12T20:01:47.440Z",
+   "fingerprint": "8fbe5f486bdd6063f0e468cfe3199c754a80892b4733b60b62cf8010eeb40d3b",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "robertcrutchfield": {
+   "slug": "robertcrutchfield",
+   "page_id": "923f3388-50c2-41e5-929d-72bb5f71442b",
+   "updatedAt": "2026-08-12T14:06:04.308Z",
+   "fingerprint": "279a8f608895fa958eb05c25eebf0f6c6a84fa3efd93ce34a92c42c7a0ca4343",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "robertkmerton": {
+   "slug": "robertkmerton",
+   "page_id": "34ccee1c-549c-490e-94ab-d217dc07b12d",
+   "updatedAt": "2026-08-12T13:03:11.319Z",
+   "fingerprint": "7e14fd65bc7f959363c0563220221385bf1acfba1a447e052d6e2391c5368440",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "rolandchilton": {
+   "slug": "rolandchilton",
+   "page_id": "60de4b15-2b19-40a9-a3e1-c8c2ecf7117d",
+   "updatedAt": "2026-11-12T20:03:33.309Z",
+   "fingerprint": "8a0214cbf538f944b530680017097311eb1ade413c3528c1a3824d0513293e5e",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "rolfloeber": {
+   "slug": "rolfloeber",
+   "page_id": "318fd745-67c2-427c-b4dc-a301cb24d3d6",
+   "updatedAt": "2026-08-12T13:09:38.028Z",
+   "fingerprint": "a88540f72d77d2e524c63528e0f5b875f072fc3f6a7acebe1e29c7fc57f079cb",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "ronaldakers": {
+   "slug": "ronaldakers",
+   "page_id": "f0b03b19-2f0b-4a6e-bd96-5575d5df648a",
+   "updatedAt": "2026-11-22T17:46:43.202Z",
+   "fingerprint": "4a3882e21d9a3eeb26b30916080e5fbd5590321af511ec84823b74b4b93caf69",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "ronaldvclarke": {
+   "slug": "ronaldvclarke",
+   "page_id": "49f2bf95-11d3-4b6f-aa0c-980c997ab6eb",
+   "updatedAt": "2026-11-12T20:12:03.452Z",
+   "fingerprint": "337a0648849b2286b9156faacceb996e21e08346e4391844f936900324ea0048",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "rossmatsueda": {
+   "slug": "rossmatsueda",
+   "page_id": "d52cf7e4-c6d9-4d20-ae5e-823255bd048a",
+   "updatedAt": "2026-11-12T20:33:23.140Z",
+   "fingerprint": "646e2e663ce69857ab1728543c3f3b274a82a94a6eafbf61202c7c528dce78a5",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "sallysimpson": {
+   "slug": "sallysimpson",
+   "page_id": "4f32a583-5d1a-41bc-a935-7c72b845fad6",
+   "updatedAt": "2026-08-12T12:44:58.488Z",
+   "fingerprint": "704a188bfec364e6aaaf01e440fc6ec59c2b37e5260e2c92535e818b9cbf9aab",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "scottdecker": {
+   "slug": "scottdecker",
+   "page_id": "8e0b47d8-10e6-4251-b58b-cb86d695b230",
+   "updatedAt": "2026-08-12T19:57:15.398Z",
+   "fingerprint": "3bc931d3b85961f94a92d4693a35c18223ee4efdd2004992c84d2250bd12463a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "shaunlgabbidon": {
+   "slug": "shaunlgabbidon",
+   "page_id": "fd7ecd99-aeb5-4ae4-acb2-c4f279728ec4",
+   "updatedAt": "2026-11-27T21:59:55.614Z",
+   "fingerprint": "788a0649f53709d2a7efab66fab3bf41d038781517b76fe9a792d7f917bfb175",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "shawnbushway": {
+   "slug": "shawnbushway",
+   "page_id": "701859aa-dd62-485b-bd25-f989c307d6de",
+   "updatedAt": "2026-11-27T22:05:42.426Z",
+   "fingerprint": "473bed90d0f715d755796442dc846d17336fd43adf1b0954d6cf0ef46911809a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "simondinitz": {
+   "slug": "simondinitz",
+   "page_id": "cbca361f-5adc-4e09-aedf-823955cc1a6d",
+   "updatedAt": "2026-08-12T14:03:27.169Z",
+   "fingerprint": "d6e4de738b57c478bdc50c54f7a5c9cddd6079280be174057d16c85d9c20d14a",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "sonjasnacken": {
+   "slug": "sonjasnacken",
+   "page_id": "a64701fa-f1e9-4edf-8f76-51a8b10bde15",
+   "updatedAt": "2026-08-12T12:44:38.895Z",
+   "fingerprint": "85a6d7094f308326528f3c2656e374ef3e5c89aecc82c3fe264b3eff1abfead0",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "stevenfmessner": {
+   "slug": "stevenfmessner",
+   "page_id": "952ef778-3c1e-45f9-9b47-1b0846a36811",
+   "updatedAt": "2026-11-27T21:03:46.837Z",
+   "fingerprint": "5c16abc586cf2d7c640718d02ffb6fa0f7de0e34e0623c3053dfe0702a139bb6",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "terencethornberry": {
+   "slug": "terencethornberry",
+   "page_id": "872042da-2198-4a00-a879-f42a83ff83b3",
+   "updatedAt": "2026-11-29T19:09:20.283Z",
+   "fingerprint": "5e101094c0ecd9d2644cecff3fcec25d8b13568526331154e35c89576ccd5b7d",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "terriemoffitt": {
+   "slug": "terriemoffitt",
+   "page_id": "124ee20f-cafa-4454-954c-7763c4a3e37c",
+   "updatedAt": "2026-11-12T20:40:52.875Z",
+   "fingerprint": "b67d157bcbf0d5fbc7a0d7c18dafacd89517247023e12b89924be7120aa6743e",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "toddclear": {
+   "slug": "toddclear",
+   "page_id": "9530690d-7399-45ea-b885-79fb8cb411ed",
+   "updatedAt": "2026-08-12T14:11:45.658Z",
+   "fingerprint": "a3dfb1b70175f92e5fc04a9bb2912b840fda27e7236e761953f480c2a837f4f0",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "tombarker": {
+   "slug": "tombarker",
+   "page_id": "ace9e4b3-659a-4077-96da-4c741bb5207a",
+   "updatedAt": "2026-08-12T14:24:38.614Z",
+   "fingerprint": "8079979d32f5205e2d50644e1a88f756cf96927e98a0b27fd9636d3f2bb17679",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "tonytravisano": {
+   "slug": "tonytravisano",
+   "page_id": "2a058754-168e-4077-9495-41bd891db814",
+   "updatedAt": "2026-08-12T12:37:13.673Z",
+   "fingerprint": "6e2a552be0f61e89786c2a28dae32ee6366daedbe0c704eff93ac9d052230d25",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "vesnanikolicristanovic": {
+   "slug": "vesnanikolicristanovic",
+   "page_id": "7ec17150-9d0a-4aa8-9a2f-c55150ca48ab",
+   "updatedAt": "2026-11-27T22:42:34.243Z",
+   "fingerprint": "72dc2d84729638abb234d55f3440df9a1129e91f6400bcda25e78229233f41eb",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "vincentwebb": {
+   "slug": "vincentwebb",
+   "page_id": "011bd04f-2c25-46d3-a107-1efafcc2c8ab",
+   "updatedAt": "2026-08-12T12:31:46.631Z",
+   "fingerprint": "9a602a527fec3408b430a3abaffc65579470262148c57f26b0033c5daeeec53f",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  },
+  "williamchambliss": {
+   "slug": "williamchambliss",
+   "page_id": "e935bc35-b37b-4447-8a00-9140f3ec4764",
+   "updatedAt": "2026-11-27T21:45:55.574Z",
+   "fingerprint": "c6bd70cf163cc6b00f69edf9c228790abe92d2964906195500b11869dea03147",
+   "recordings": 1,
+   "first_seen": "2026-11-27",
+   "last_checked": "2026-11-29T20:05:13Z"
+  }
+ }
+}
