@@ -8,6 +8,12 @@ A structured, versioned list of every interview published on the Oral History of
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
 - **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page, with a PDF copy in `transcripts/pdf/`), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
 
+## Download everything
+
+- **Easiest:** [download the whole repository as a zip](https://github.com/crimconsortium/criminologystories/archive/refs/heads/main.zip) (about 50 MB). Or click the green **Code** button above, then **Download ZIP**.
+- **A fixed version to cite:** open the [latest release](https://github.com/crimconsortium/criminologystories/releases/latest) and click **Source code (zip)**.
+- **With Git:** `git clone https://github.com/crimconsortium/criminologystories.git`, then `git pull` inside the folder to get updates.
+
 ## Files
 
 | File | Contents |
