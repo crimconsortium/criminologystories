@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "CrimRxiv Consortium"
     email: consortium@crimrxiv.com
-version: "v2026-12-01"
+version: "v2026-12-01.1"
 date-released: "2026-12-01"
 repository-code: "https://github.com/crimconsortium/criminologystories"
 url: "https://www.criminologystories.com/"
