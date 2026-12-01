@@ -58,7 +58,7 @@ Counting starts after the line "Note: This transcript has been professionally pr
 
 ## How to cite
 
-> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-11-29) [Data set]. https://github.com/crimconsortium/criminologystories
+> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-12-01) [Data set]. https://github.com/crimconsortium/criminologystories
 
 Please also credit the Oral History of Criminology Project (https://www.criminologystories.com/) as the source of the interviews.
 
