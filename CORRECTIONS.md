@@ -17,4 +17,4 @@ The transcripts in `transcripts/` are copies of the pages on [criminologystories
 
 | Date | Interviewee | File | What changed | Reported by |
 |---|---|---|---|---|
-| | | | No corrections yet (archive started 2026-12-01). | |
+| 2026-12-01 | Freda Adler | [transcripts/fredaadler.md](transcripts/fredaadler.md) | Fixed a find-and-replace error that had turned "ten" into "10" (e.g. "sen10ce", "10ded", "writ10"), and one follow-up typo ("sentecing"). Fixed on the site before the first release. | Data Manager check |
