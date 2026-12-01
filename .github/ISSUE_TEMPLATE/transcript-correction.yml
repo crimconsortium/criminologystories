@@ -1,0 +1,40 @@
+name: Transcript correction
+description: Report an error in an interview transcript
+title: "Correction: [interviewee name]"
+labels: ["transcript correction"]
+body:
+  - type: input
+    id: interviewee
+    attributes:
+      label: Interviewee
+      description: Whose interview is it?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Page or file
+      description: The page URL on criminologystories.com, or the file in transcripts/
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Quote the passage as it reads now.
+    validations:
+      required: true
+  - type: textarea
+    id: corrected
+    attributes:
+      label: Corrected text
+      description: How it should read.
+    validations:
+      required: true
+  - type: input
+    id: timestamp
+    attributes:
+      label: Time in the video (optional)
+      description: Where in the recording the passage is, for example 23:15.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

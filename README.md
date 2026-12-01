@@ -6,7 +6,7 @@ A structured, versioned list of every interview published on the Oral History of
 - **Data as of:** 2026-11-29
 - **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
-- **What is not here:** full transcripts, page HTML and video files. Read and watch the interviews on the OHCP website; this dataset publishes counts and descriptive fields only.
+- **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
 
 ## Files
 
@@ -18,6 +18,12 @@ A structured, versioned list of every interview published on the Oral History of
 | `data/ohcp_excluded_and_aliases.csv` | Every site URL that is not a row, with the reason or the canonical page it points to. |
 | `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
 | `data/ohcp_dataset.xlsx` | All of the above as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). |
+| `transcripts/<slug>.md` | The full page text of each interview (and the two panel pages) as readable Markdown: a header block with the name, page and video links, caption, interviewer(s), year, length and word count, then the keywords and the transcript, one paragraph per speaker turn. |
+| `site-archive/html/` | The body of every page on criminologystories.com exactly as served on the archive date (site scripts, styles and embedded site data removed). |
+| `site-archive/pages/` | Readable copies of the other pages: home (with the scholar list), About, Publications, the two publication pages and the University of Missouri-St. Louis page. |
+| `site-archive/images/` | Scholar portraits and the site logos. |
+| `site-archive/manifest.csv` | Every archived file with its source URL, archive date and SHA-256 checksum. |
+| `CORRECTIONS.md` | How transcript corrections are made, and the log of corrections. |
 | `state/manifest.json` | Per page: slug, PubPub page id, updatedAt, content fingerprint, first seen, last checked. Used to detect changes on refresh. |
 
 ## Columns (`ohcp_interviews.csv`)
@@ -62,7 +68,7 @@ A view-only Google Sheet of the main table, for browsing: https://docs.google.co
 
 ## License
 
-The dataset (the tables and documentation in this repository) is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0); see `LICENSE` or https://creativecommons.org/licenses/by-nc-sa/4.0/. You may share and adapt it for non-commercial purposes, with credit, if you share your adaptations under the same license. The interviews themselves (videos and transcripts) belong to the Oral History of Criminology Project and are not covered by this license.
+Everything in this repository (the tables, the transcripts, the archived pages and images, and the documentation) is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0); see `LICENSE` or https://creativecommons.org/licenses/by-nc-sa/4.0/. You may share and adapt it for non-commercial purposes, with credit, if you share your adaptations under the same license. The transcripts and page text are © the Oral History of Criminology Project, which publishes them here under this license. The videos are not copied into this repository; they stay with their YouTube channels (mainly the American Society of Criminology and Criminologists without Borders) and, for one recording, the site itself.
 
 ## Contact
 
