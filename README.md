@@ -6,7 +6,7 @@ A structured, versioned list of every interview published on the Oral History of
 - **Data as of:** 2026-11-29
 - **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
-- **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
+- **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page, with a PDF copy in `transcripts/pdf/`), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
 
 ## Files
 
@@ -19,6 +19,7 @@ A structured, versioned list of every interview published on the Oral History of
 | `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
 | `data/ohcp_dataset.xlsx` | All of the above as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). |
 | `transcripts/<slug>.md` | The full page text of each interview (and the two panel pages) as readable Markdown: a header block with the name, page and video links, caption, interviewer(s), year, length and word count, then the keywords and the transcript, one paragraph per speaker turn. |
+| `transcripts/pdf/<slug>.pdf` | A PDF copy of each transcript, for reading, printing and citing. The PDFs are generated from the Markdown files, which stay the version that gets corrected; every update rebuilds them. |
 | `site-archive/html/` | The body of every page on criminologystories.com exactly as served on the archive date (site scripts, styles and embedded site data removed). |
 | `site-archive/pages/` | Readable copies of the other pages: home (with the scholar list), About, Publications, the two publication pages and the University of Missouri-St. Louis page. |
 | `site-archive/images/` | Scholar portraits and the site logos. |

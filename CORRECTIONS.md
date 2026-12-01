@@ -10,7 +10,7 @@ The transcripts in `transcripts/` are copies of the pages on [criminologystories
 ## What happens next
 
 1. The OHCP checks the correction against the recording and fixes the page on the website.
-2. At the next update of the repository, the corrected transcript file is replaced. Its old and new text can be compared line by line in the repository history, because each speaker turn sits on its own line.
+2. At the next update of the repository, the corrected transcript file is replaced and its PDF copy is rebuilt. Its old and new text can be compared line by line in the repository history, because each speaker turn sits on its own line.
 3. The change is logged below and named in the release notes.
 
 ## Correction log
