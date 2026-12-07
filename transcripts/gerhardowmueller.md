@@ -23,7 +23,7 @@ Video: [With James Finckenauer (1997)](<https://www.youtube.com/watch?v=Lq3ywfqa
 
 Keywords: Escaping from Hitler’s Germany, criminal justice in law schools, working at the United Nations, The World Crime Survey, globalization and crime, international and comparative criminal law
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jim Finckenauer:** Hello, my name is Jim Finckenauer. We're here at the University of Pennsylvania. It's November 14, 1997, and it's my pleasure to be interviewing my distinguished colleague from the Rutgers University School of Criminal Justice, Professor Gerhard Mueller. Thank you, Gerhard. Welcome.
 

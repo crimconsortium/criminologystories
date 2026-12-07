@@ -23,7 +23,7 @@ Video: [With Freda Adler (1997)](<https://www.youtube.com/watch?v=JHsj4J87ees>)
 
 Keywords: criminology, patterns of criminal homicide, subculture of violence, delinquency in a birth cohort, research in China, mentoring
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Freda Adler:** I'm Freda Adler. It is November 14th, 1997, and I'm interviewing Professor Marvin Wolfgang at the University of Pennsylvania. I am particularly delighted to be interviewing Professor Wolfgang. We met about 45 years ago when I was an undergraduate, and Professor Wolfgang was an instructor, and then we met again when I came back to graduate school, and Dr. Wolfgang was my mentor and the person who saw me through my dissertation, the chair of my dissertation, and I am very honored for you to meet Dr. Wolfgang.
 

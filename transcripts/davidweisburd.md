@@ -23,7 +23,7 @@ Video: [With Cynthia Lum (2013)](<https://www.youtube.com/watch?v=WBpPPYVmZPc>)
 
 Keywords: mentors at Yale, community policing research, Rutgers, Hot Spots experiment, Hebrew University, place-based criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Cynthia Lum:** Hello, everyone. My name is Cynthia Lum. I'm a professor at George Mason University, and today I have the great pleasure of interviewing David Weisburd, professor at George Mason University, for the Oral History Criminology Project at the American Society of Criminology. Professor Weisburd holds a joint appointment as a distinguished professor in the Department of Criminology, Law, and Society at George Mason. He's also the Walter E. Meyer Professor of Law and Criminal Justice at the Hebrew University Law School in Jerusalem.
 

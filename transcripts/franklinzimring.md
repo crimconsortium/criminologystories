@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2016)](<https://www.youtube.com/watch?v=Zsmolj6V16U
 
 Keywords: University of Chicago, University of California at Berkeley, law, deterrence, capital punishment, violence, juvenile crime, police killings, comparative criminal justice, criminal justice policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the American Society of Criminology, is pleased to present a conversation with Franklin E. Zimring, coming to you November 18th, 2016, from the annual meetings of the American Society of Criminology here in New Orleans. Just a brief bit of background on Professor Zimring before we begin the discussion of his life and his career, and the contents of his academic contributions.
 

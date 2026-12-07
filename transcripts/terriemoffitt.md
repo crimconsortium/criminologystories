@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2012)](<https://www.youtube.com/watch?v=ONSMfyugWJI
 
 Keywords: USA, developmental taxonomy, Dunedin Study, genetics and crime, life-course criminology, longitudinal research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in collaboration with the American Society of Criminology, is pleased to present to you a conversation with Terrie Moffitt, although you've been going by Tammy?
 

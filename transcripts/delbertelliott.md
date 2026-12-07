@@ -23,7 +23,7 @@ Video: [With D. Wayne Osgood (2011)](<https://www.youtube.com/watch?v=ztMDUy963B
 
 Keywords: strain theory, integrated theory, interdisciplinary survey research, longitudinal research, delinquency
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **D. Wayne Osgood:** Hi. This is Wayne Osgood and I’m here with Del Elliott at the 2011 ASC meeting in Washington DC. And I have the honor of talking to Del for a while about his career, life and interests and all that. Brendan asked me to start by saying a little about Del’s background to set a context for this, things that he’s accomplished over the years. Del got his BA from Pamona College in 1955 and went to the University of Washington for his graduate studies, getting his Ph.D. in Sociology in 1961. He started his career at San Diego State College as it was then, rather than university? Right Del?
 

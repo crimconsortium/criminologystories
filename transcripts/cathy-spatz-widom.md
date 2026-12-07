@@ -23,7 +23,7 @@ Video: [With Amie M. Schuck (2024)](<https://www.youtube.com/watch?v=05ESRMVgpC0
 
 Keywords: childhood abuse and neglect, family violence, Brandeis University, Harvard University, Indiana University, University of Albany, Rutgers University, John Jay College of Criminal Justice, psychology/psychiatry, Broadmoor Hospital (UK), Stockholm Prize
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Amie M. Schuck:** Hello, and welcome to the Oral History Project for Criminology. We're here today in Philadelphia at the meetings of the American Society of Criminology in 2023. My name is Amie Schuck, and I'm pleased to interview Cathy Spatz Widom about her life and distinguished career in criminology and criminal justice. Before we begin, I want to give a little background. Dr. Widom is currently a distinguished professor in the psychology department at John Jay and a member of the Graduate Center faculty at the City University of New York.
 

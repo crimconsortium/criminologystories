@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=afSIMmY8f7E
 
 Keywords: Home Office (UK), Situational crime prevention, opportunity structure, natural experiments, environmental crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the American Society of Criminology, is pleased to present an interview with Ron Clark. We're joining Ronald Clark here on campus of Rutgers University in Newark, New Jersey. Just brief introduction to Dr. Ronald Clark's life and career, some of the seminal elements he's contributed to the scholarship over the course of the duration of his career.
 

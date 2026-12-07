@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=LQAb7OvxxR8
 
 Keywords: University at Albany, Oral History, empirical approaches, Gluecks' delinquency cohort data, life course criminology, National Institute of Justice
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History, Criminology, and Criminology Project, in conjunction with the American Society of Criminology, is pleased to present an interview with John Laub. We're joined by John here, May 4th, 2015, here in his office at the University of Maryland, where in a few weeks he will retire. For those of you who aren't immediately familiar with Dr. Laub's work, just a brief sketch here with some helpful assistance by John here in condensing his CV.
 

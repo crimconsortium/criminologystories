@@ -23,7 +23,7 @@ Video: [With Jodi Lane (2012)](<https://www.youtube.com/watch?v=3iTTK147E1s>)
 
 Keywords: USA, Ohio State, corrections, probation and parole, applied research, RAND, influencing policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jodi Lane:** Hello. I'm Jodi Lane. I'm a professor at the University of Florida. We're at the ASC meetings in November of 2012, and I'm here to interview Joan Petersilia for the oral history project.
 

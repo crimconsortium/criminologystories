@@ -23,7 +23,7 @@ Video: [With Geoffrey Alpert (1996)](<https://www.youtube.com/watch?v=Y81COU9yuP
 
 Keywords: Gang research, self-reported delinquency research, Chicago School/neighborhoods, studying sociology at Chicago, self-reported delinquency studies, Book: Group Processes and Gang Delinquency
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Geoffrey Alpert:** We're sitting here with Jim Short, and I'm very proud to be able to discuss some of his career and some of his past accomplishments with him. I guess first, Jim, can you give us a little bit of information on how you became involved in criminology?
 

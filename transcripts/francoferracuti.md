@@ -24,7 +24,7 @@ Video: [Remembered: Panel Discussion with Gerhard Mueller, Simon Dinitz, Marshal
 
 Keywords: Italy, identifying and measuring the subculture of violence
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Gerhard Mueller:** This is the 22nd of November, 1996. We're in the city of Chicago on the occasion of the American side of criminology meeting. There are four friends of one of the most remarkable figures in the history of criminology who have gathered here to commemorate him. This person was Franco Ferracuti. The four of us will now introduce ourselves. I'm Gerhard Mueller, Rutgers University, Newark, New Jersey.
 

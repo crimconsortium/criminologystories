@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2018)](<https://www.youtube.com/watch?v=uAAV5EPHdWo
 
 Keywords: Ohio State University, Temple University, University of Louisville, Academy of Criminal Justice Sciences, evaluation research, criminology, research methods, Richard Lundman, organizational behavior, capital punishment, statistics, Southern Police Institute, racial profiling, police leadership
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Academy of Criminal Justice Sciences, in conjunction with the Oral History Criminology Project, is pleased to present a conversation with Gennaro F. Vito. He joins us, or we join him, I should say, in his office here on May 15th, 2018, at the University of Louisville. Just a brief bit of a background here for those viewers who are not yet familiar with Dr. Vito and his work before we get into the substance of his life and his academic career.
 

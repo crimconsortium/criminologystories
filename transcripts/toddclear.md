@@ -23,7 +23,7 @@ Video: [With Natasha Frost (2017)](<https://www.youtube.com/watch?v=nXAwiQe1-Og>
 
 Keywords: Anderson College, SUNY at Albany, Vincent O'Leary, corrections, penology, community corrections, community justice, American Society of Criminology, Academy of Criminal Justice Sciences
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Natasha Frost:** Hello, welcome to the Oral History of Criminology Project. We are here today in Philadelphia at the annual meeting of the American Society of Criminology. My name's Natasha Frost, and I'm here interviewing Todd Clear about his life and distinguished career in criminology and particularly in corrections. I'll give a little bit of a background of Todd before we get started. Today, Todd received the Lifetime Achievement Award from the Division on Corrections and Sentencing. It probably sets the stage to let everyone know that Todd is one of the most distinguished scholars of corrections that our field has ever known. He has a degree, a PhD, in criminal justice from SUNY Albany, at some point in the '70s, I'll just say it that way, and he's had major academic appointments at Florida State University, where he was associate dean, at John Jay College of Criminal Justice, where he was a distinguished professor and also the executive officer of the doctoral program.
 

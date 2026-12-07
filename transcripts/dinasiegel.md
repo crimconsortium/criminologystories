@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2015)](<https://www.youtube.com/watch?v=b3O7U4QNHtY>)
 
 Keywords: The Netherlands, anthropological approach, ethnography, organized crime, migration, human trafficking, European Society of Criminology, diamond smuggling, cultural criminology, terrorism, crime and music
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Welcome to the Oral History Project of Criminology. We are here in Washington DC at the meetings of the American Society of Criminology. I'm pleased that we are going to be interviewing Dr. Dina Siegel of the Netherlands to talk about her life and distinguished career in criminology. Dr. Siegel is a professor of criminology at Utrecht University, and she's been there since 2009.
 

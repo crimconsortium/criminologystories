@@ -23,7 +23,7 @@ Video: [With Rosemary Barberet (2015)](<https://www.youtube.com/watch?v=htcHcQX4
 
 Keywords: Finland, HEUNI (European Institute for Crime Prevention and Control), Finnish Ministry of Justice, research for practice, United Nations, UN Convention on Transnational Organized Crime, corruption, European Union, money laundering, victimology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Rosemary Barberet:** Hello, welcome to the Oral History of Criminology Project. We are here today in Orlando, Florida, with beautiful weather, at the meeting of the Academy of Criminal Justice Sciences in 2015. My name is Rosemary Barberet, and I am pleased today to interview Matti Joutsen of Finland about his life and distinguished career in criminology and criminal justice.
 

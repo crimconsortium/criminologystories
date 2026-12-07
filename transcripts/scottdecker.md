@@ -23,7 +23,7 @@ Video: [With David Pyrooz (2022)](<https://www.youtube.com/watch?v=lrnJONViCBU>)
 
 Keywords: Florida State University, University of Missouri St. Louis, evaluation research, policing, St. Louis homicide, ethnography, street and prison gangs, burglary, armed robbery, drug smuggling, corrections, Arizona State University, Vollmer Award
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **David Pyrooz:** Hello. Welcome to the *Oral History of Criminology Project*. We are here today in Atlanta, Georgia, at the meeting of the American Society of Criminology in 2022. My name is David Pyrooz. I'm an Associate Professor at the University of Colorado, Boulder. I'm very pleased to interview Scott Decker today, and to tell you about his life, and his distinguished career in Criminology and Criminal Justice.
 

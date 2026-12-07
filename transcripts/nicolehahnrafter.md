@@ -23,7 +23,7 @@ Video: [With Chester Britt (2014)](<https://www.youtube.com/watch?v=lIAFrZaGza4>
 
 Keywords: USA, social constructionism, biology and crime, crime in film, women and crime, genocide
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Chester Britt:** Welcome to the *Oral History Project*. This is being recorded at the 2014 Annual Meetings of the American Society of Criminology. I'm pleased to introduce Professor Nikki Rafter, Nicole Rafter. Can I call you Nikki?
 

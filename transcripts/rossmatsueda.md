@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=cxW2Yow9XtA
 
 Keywords: differential association, social control, labeling, rational choice theory, Donald Cressey, George Herbert Mead, neighborhoods and crime, life course trajectories, drug use and crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History and Criminology Project in conjunction with the American Society of Criminology is pleased to present to you a conversation with Ross L. Matsueda. We're joining Ross here in Seattle, Washington, where he is the Blumstein-Jordon endowed professor of sociology and has been since 2010. It is May 28, 2015. Just a brief recitation, worked hard to condense his CV, his illustrious CV, into a couple of highlights or bullet points here for our audience here.
 

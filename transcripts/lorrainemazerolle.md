@@ -23,7 +23,7 @@ Video: [With David Weisburd (2018)](<https://www.youtube.com/watch?v=o5m2rv7ZsWY
 
 Keywords: University of Queensland, American Society of Criminology, Rutgers University, Ron Clarke, policing, drug markets, civil remedies, third party policing, Freda Adler, Frank Cullen, mentoring, international criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **David Weisburd:** My name is David Weisburd. I'm from George Mason University and Hebrew University in Jerusalem. It's November 16th, 2018. We're here in Atlanta, Georgia, at the American Society of Criminology meetings, and our purpose today is to interview Lorraine Mazerolle for the Oral History Criminology Project. Let me begin by telling you a little bit about Lorraine. Lorraine is an Australian Research Council Laureate Fellow and the Chair of Criminology in the School of Social Science at the University of Queensland. She is a Chief Investigator with the ARC Center of Excellence for Children and Families over the Life Course, the Editor-in-Chief of the *Journal of Experimental Criminology*, and a fellow of the American Society of Criminology, the Academy of Experimental Criminology, and the Academy of Social Sciences in Australia.
 

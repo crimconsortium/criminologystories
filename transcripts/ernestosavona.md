@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2012)](<https://www.youtube.com/watch?v=vDPAERnoigk>)
 
 Keywords: Italy, criminology, law, transnational crime, organized crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Well, hello. I'm very pleased to be here on November 20th, 2012 with noted Italian criminologist, Ernesto Savona. I am Jay Albanese, and this is part of the ASC Oral History Project. Ernesto, I'm very pleased to see you here as a world-traveled criminologist arriving here in Chicago from Dubai just yesterday. I'd like to talk a little bit about your life and career and how you got to where you are in this interesting life of yours. You are an Italian. Tell me, how did you begin, in terms of, how did your first interest in criminology arise in your life? Did it happen at university, or where did it occur?
 

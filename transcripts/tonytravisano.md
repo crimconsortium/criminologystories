@@ -23,7 +23,7 @@ Video: [With Norm Carlson (1996)](<https://www.youtube.com/watch?v=rMa_jcPKAdM>)
 
 Keywords: American Correctional Association, juvenile and adult corrections, correctional administration, accreditation, professionalization, prison crowding
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Norm Carlson:** I'm Norm Carlson, a participant in the Oral History Project today. I'm going to be interviewing Tony Travisano. Anthony Travisano is the full name. Former executive director of the American Correctional Association, and prior to that, a long and distinguished career in the field of corrections, both at the juvenile level as well as in the adult field. Tony, how did you get started in corrections? What brought you into this field anyway?
 

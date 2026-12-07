@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2023)](<https://www.youtube.com/watch?v=LrgcW2doioM
 
 Keywords: State University of New York at Albany, measurement of crime over time, firearms, gun research, victimology, statistical methods, policy research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** Welcome to the Oral History of Criminology Project. I'm Brendan Dooley, Mount St. Mary's University in Maryland, and I'm joined today here with David McDowall. The occasion is the 2023 American Society of Criminology meetings here in Philadelphia. Just a brief bit of background here on David before we enter into the early portions of his career, and then we explore the nuances of his career as it's developed over time. He began as an undergraduate out at Portland State University, earning a bachelor's degree in 1973 before moving to the Midwest for a master's and a doctoral degree in sociology as well from Northwestern University, obtaining that degree in 1980.
 

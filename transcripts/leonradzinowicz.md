@@ -31,7 +31,7 @@ Video: [With Marvin Wolfgang (1997)](<https://www.youtube.com/watch?v=4vfhU6oK7c
 
 Keywords: England, Poland, criminology, criminal law, capital punishment, policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Marvin Wolfgang:** I am Marvin Wolfgang, a professor at the University of Pennsylvania. It's November the 14th here at the university, and I have the honor of interviewing Sir Leon Radzinowicz, former director of the Institute of Criminology at the University of Cambridge. Good morning, Sir Leon.
 

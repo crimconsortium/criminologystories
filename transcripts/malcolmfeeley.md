@@ -23,7 +23,7 @@ Video: [With Jonathan Simon, Diego Zysman Quiros and Mariano Sicardi (2018)](<ht
 
 Keywords: New penology, actuarial justice, criminal justice, preventive detention, prediction, risk assessment, punishment, American Society of Criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Diego Zysman:** Today is February 22nd, 2018. We are at the University of California, Berkeley, School of Law, to talk about with Malcolm Feeley and Jonathan Simon. My name is Diego Zysman. He is Mariano Sicardi, both from University of Buenos Aires, Argentina. 25 years ago, Malcolm Feeley and Jonathan Simon published a set of groundbreaking contributions that highlight the rising prominence of new penology practices and actuarial justice politics.
 

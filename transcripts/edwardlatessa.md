@@ -23,7 +23,7 @@ Video: [With Alexandra Holsinger (2017)](<https://www.youtube.com/watch?v=gPGzOF
 
 Keywords: Ohio State University, University of Cincinnati, corrections, community corrections, policy research, program evaluation, recidivism, offender rehabilitation, Simon Dinitz, Harry Allen, Academy of Criminal Justice Sciences, American Society of Criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Alexandra Holsinger:** We're in Kansas City at the 2017 meetings of the Academy of Criminal Justice Sciences, and I'm here with Dr. Edward J. Latessa of the University of Cincinnati. We're going to share a little bit about Ed's life and career for the oral history project that ACJS is engaged in.
 

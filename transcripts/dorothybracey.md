@@ -23,7 +23,7 @@ Video: [With Donna Hale (1997)](<https://www.youtube.com/watch?v=mGNLyAmuZJs>)
 
 Keywords: policing, functional approach to studying police corruption, qualitative research in criminal justice, studying at Harvard University
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Donna Hale:** Good afternoon. I'm Donna Hale. I'm here today with Dr. Dorothy Bracey from the John Jay College of Criminal Justice Graduate Center, City University of New York. I'm very pleased to have this opportunity to interview Dr. Bracey about her contributions to the field of Criminal Justice and Criminology. I'd like to begin first by asking Dorothy, Dorothy, how did you become involved in Criminology and Criminal Justice?
 

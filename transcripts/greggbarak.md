@@ -23,7 +23,7 @@ Video: [With Robert Bohm (2019)](<https://www.youtube.com/watch?v=V6a6f47Y2Wk>)
 
 Keywords: UC-Berkeley, Eastern Michgan University, American Society of Criminology, Academy of Criminal Justice Sciences, critical criminology, radical criminology, white-collar and corporate crime, Herman Schwendinger, state crime, homelessness
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Bob Bohm:** Welcome to the Oral History of Criminology Project. We are here today in Baltimore, Maryland, at the meeting of the Academy of Criminal Justice Sciences in 2019. My name is Bob Bohm, and I'm pleased to interview my good friend Gregg Barak of Eastern Michigan University about his life and distinguished career in criminology and criminal justice. Before I have Gregg respond to some questions, I'd like to highlight some of Gregg's many career accomplishments.
 

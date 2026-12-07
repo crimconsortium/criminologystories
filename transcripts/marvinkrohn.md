@@ -23,7 +23,7 @@ Video: [With Jeff Ward (2018)](<https://www.youtube.com/watch?v=ARr7ck2ugNw>)
 
 Keywords: University of Florida, Life course criminology, Interactional theory, Criminological theory, Rochester Youth Development Study, Gangs, Social networks and crime, Self-report method, American Society of Criminology.
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jeff Ward:** Hello, welcome to the Oral History of Criminology Project. We are here today in Atlanta in 2018 at the annual meeting of the American Society of Criminology. My name is Jeff Ward and I'm here today interviewing Marv Krohn. Dr. Marv Krohn received his Ph.D. in 1974 from Florida State University, his master's degree from the University of Maryland in 1972, and his bachelor's degree from the College of Worcester in 1969.He has held appointments at Western Illinois University, the University of Iowa, the University at Albany, and currently is a professor at the University of Florida. He is an American Society of Criminology Fellow, has received a Chancellor's Award for teaching, is a Hindling Award winner, and has also received the ACJS Mentoring Award. Marvin, before you got into academia, can you tell me a little bit about what life was like before you started your career?
 

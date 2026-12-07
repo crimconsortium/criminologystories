@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2017)](<https://www.youtube.com/watch?v=3VnwawkZmis
 
 Keywords: Florida State University, Jacksonville State University, death penalty, critical criminology, Richard Quinney, criminological theory, public policy, Academy of Criminal Justice Sciences
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the Academy of Criminal Justice Sciences, is pleased to present a conversation with Robert 'Bob' M. Bohm. It's March 22nd, 2017. We're coming to you from-- This is your hometown?
 

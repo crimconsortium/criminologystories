@@ -23,7 +23,7 @@ Video: [With Mark Berg (2018)](<https://www.youtube.com/watch?v=cSVHu1Qa-_E>)
 
 Keywords: Indiana University, violence, aggression, gender, situational factors, race, alcohol, domestic violence
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Mark Berg:** Hello. It is November 16th, 2018. I am here in Atlanta, Georgia at the Marriott with Professor Richard Felson. We are at the annual American Society of Criminology meetings. Today, we are here to discuss Rich's life, professional work, reflections on the field, his own work, and perhaps to glean some advice from him on how to pursue a productive and worthwhile career in criminology and other pursuits.
 

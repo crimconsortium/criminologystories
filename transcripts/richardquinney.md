@@ -23,7 +23,7 @@ Video: [With John Laub (1996)](<https://www.youtube.com/watch?v=cJC_HiorrH0>)
 
 Keywords: Criminology and politics, influence of Marx, theoretical-academic work versus applied, Peacemaking Criminology, radical criminology and mainstream
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John:** We are here today with Richard Quinney, Professor of Sociology at Northern Illinois University. Professor Quinney has a long and distinguished career in the study of crime, law, deviance and social problems. He is particularly well-known for his work on criminological theory. For his outstanding contributions to criminology, Professor Quinney was awarded the Edwin Sutherland Award from the American Society of Criminology in 1984. For the record, I should say that we are meeting today, November 21st, 1996, in Chicago, Illinois, at the annual meeting of the American Society of Criminology for the Oral History Archives Project. I'd like to start by asking you, Professor Quinney, how did you get involved in the field of criminology?
 

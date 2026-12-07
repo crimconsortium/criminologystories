@@ -23,7 +23,7 @@ Video: [With Mark Hamm (1996)](<https://www.youtube.com/watch?v=ceV4Skc-TiQ>)
 
 Keywords: Training at UCLA and Indiana University, qualitative work (*Box Man, On the Take*, and “The Saints and the Roughnecks”), Law, Order and Power, working within the critical criminology tradition, the War on Drugs, state organized crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Frank Taylor:** Hello. My name is Frank Taylor, Project Director of the Oral History of Criminology and Criminal Justice. I am speaking to you today from Chicago, Illinois. The date is November 21<sup>st</sup>, 1996. Today we’re going to interview William Chambliss.
 

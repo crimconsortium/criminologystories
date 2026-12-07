@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2011)](<https://www.youtube.com/watch?v=VmA-31uVeuk
 
 Keywords: SUNY-Albany, decision making in criminal justice, victimization, the general theory of crime (self-control)
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Interviewer:** The Oral History and Criminology Project is proud to bring you or present a conversation with Michael R. Gottfredson. We're coming to you from the 2011 Annual Meetings of the American Society of Criminology. Michael Gottfredson started his academic career as an undergraduate at the University of California, Davis, before pursuing a Ph.D. from the School of Criminal Justice at the State University of New York at Albany, and earned his degree in 1976. From 1976 to 1979, he served as director of the Criminal Justice Research Institute.
 

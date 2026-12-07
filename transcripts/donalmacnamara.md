@@ -23,7 +23,7 @@ Video: [With Barbara Raffel Price (1996)](<https://www.youtube.com/watch?v=SPimr
 
 Keywords: Founding of American Society of Criminology, editor Criminology Studies at Columbia and New York University, emergence of the field (professional organizations and departments).
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Barbara:** I'm Barbara Raffel-Price, Dean of Graduate Studies at John Jay College of Criminal Justice. I'm here today to interview Professor Donal E J McNamara, who's Distinguished Professor of Criminal Justice Emeritus at John Jay College. Hi, Mac.
 

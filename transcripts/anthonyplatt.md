@@ -23,7 +23,7 @@ Video: [With Johann Koehler (2015)](<https://www.youtube.com/watch?v=45HLsr4sOU8
 
 Keywords: Oxford, Berkeley, Chicago, Child Savers, revisionist history, labelling theory, historical research, radical criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Johann Koehler:** Morning. It's August 16th, 2015. My name's Johann Koehler. I'm a graduate student at the University of California, Berkeley School of Law. I'm here on behalf of the Oral History of Criminology Project. I'm delighted to be joined by Tony Platt, who is a Professor of Social Work Emeritus at California State University, Sacramento, and a distinguished scholar at the Center for the Study of Law and Society, also at the University of California, Berkeley.
 

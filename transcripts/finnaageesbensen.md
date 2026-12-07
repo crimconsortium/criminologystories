@@ -23,7 +23,7 @@ Video: [With Dana Peterson (2019)](<https://www.youtube.com/watch?v=NieBW6jsO3c>
 
 Keywords: University of Colorado Boulder, University of Nebraska Omaha, University of Missouri St. Louis, youth violence, Denmark, Behavioral Research Institute, Gang Resistance Education and Training (G.R.E.A.T.) Program, criminology, gang transitions, youth gangs in international perspective
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Dana Peterson:** It's Thursday, November 14th, 2019. We are at the American Society of Criminology Conference in San Francisco, California. I'm Dana Peterson. I'm an Associate Professor and Director of Graduate Studies at the University of Albany School of Criminal Justice. I have the distinct honor, and absolute pleasure of talking here with my mentor, colleague, and good friend, Finn Esbensen, Professor Emeritus from the University of Missouri-St. Louis.
 

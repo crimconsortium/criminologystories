@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2013)](<https://www.youtube.com/watch?v=S45NGcJ6Uik
 
 Keywords: USA, Talcott Parsons, deviance, schools and crime, youth crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** It's August 2013. And we're here in New Brunswick, New Jersey. And in conjunction with the American Society of Criminology, The Oral History of Criminology Project is pleased to introduce Jackson Toby to our collection of scholars. Jackson Toby began his work at Harvard University and graduated in 1950, producing a dissertation under the direction of Talcott Parsons, who arguably was one of the seminal sociologists during that period.
 

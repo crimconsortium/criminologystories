@@ -23,7 +23,7 @@ Video: [With Alexis Abramowitz and André Kuhn (1996)](<https://www.youtube.com/
 
 Keywords: Switzerland, international victimization research, SUNY-Albany, victim studies, mentoring
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Alexis Abramowitz:** Hi, I'm Alexis Abramowitz. I have a PhD from SUNY Albany. I taught for Central Texas College in Berlin. I lived in Germany for 10 years. I'm currently living in the Netherlands and was working for the Ministry of Justice for the Research and Documentation Center. My relationship with Martin Killias goes back quite a few years. Martin was a professor at the State University of Albany in New York, where I first attended, had a tremendous influence upon my life and my career. I'd like to introduce his colleague, André. André, would you please tell us something about yourself?
 

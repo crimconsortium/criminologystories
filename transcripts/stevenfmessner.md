@@ -23,7 +23,7 @@ Video: [With Eric P. Baumer (2013)](<https://www.youtube.com/watch?v=elTc7FvqiKk
 
 Keywords: USA, social organization and crime, institutional anomie theory, criminal homicide, Germany, spatial patterns of violent crime, crime in China
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Eric Baumer:** Welcome. We are very delighted to be here at the 2013 ASC meetings in Atlanta, Georgia. And it's my pleasure to have the opportunity to interview Professor Steven Messner, distinguished Teaching Professor from the University at Albany, State University of New York.
 

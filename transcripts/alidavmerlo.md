@@ -23,7 +23,7 @@ Video: [With Peter Benekos (2017)](<https://www.youtube.com/watch?v=FF7zkOjssvk>
 
 Keywords: Youngstown State University, Northeastern University, Fordham University, Westfield State University, juvenile justice, Indiana University of Pennsylvania, evidence-based practice, juvenile crime, disproportionate minority confinement, Academy of Criminal Justice Sciences, Prison Rape Elimination Act, European Society of Criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Pete Benekos:** Hello, and welcome to the Oral History Project. We are interviewing Alida Merlo today. We're in Kansas City, Missouri, for the 2017 Annual Meeting of the Academy of Criminal Justice Sciences. My name is Pete Benekos. I'm a professor emeritus at Mercyhurst University in Pennsylvania. Alida Merlo is professor of criminology and criminal justice at Indiana University of Pennsylvania. I'm very honored to interview my friend and colleague of many years about her work and her contributions to the field of criminology and criminal justice.
 

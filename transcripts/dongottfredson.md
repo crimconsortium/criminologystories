@@ -23,7 +23,7 @@ Video: [With Michael Gottfredson (1996)](<https://www.youtube.com/watch?v=sMOnPN
 
 Keywords: Corrections, starting the School of Criminal Justice at Rutgers University, growth of criminal justice from sociology, decision making processes in criminal justice
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Michael Gottfredson:** Now, you were born and raised in California.
 

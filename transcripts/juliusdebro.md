@@ -23,7 +23,7 @@ Video: [With John Hepburn (2016)](<https://www.youtube.com/watch?v=gexGy9s9mEc>)
 
 Keywords: University of California Berkeley, University of Maryland, Atlanta University, Joint Commission on Criminology and Criminal Justice, corrections, ex-offenders, African Americans and criminal justice
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John Hepburn:** My name is John Hepburn, and it's my pleasure today to interview Dr. Julius Debro. We're at the 2016 meetings of the American Society of Criminology. We're glad to participate. I'm sure Julius is. I'm willing to work with Julius on participating in this very important oral history project. We can begin with a quick review of Julius's background. Then we want to, obviously, let him tell us in his own words all the things that make him worthy of this honor today. Julius, let's begin with the fact that, how did you move into the field of criminology? It's a nice, open-ended question.
 

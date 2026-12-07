@@ -23,7 +23,7 @@ Video: [With AnnMarie Cordner (2018)](<https://www.youtube.com/watch?v=_-lQmN7yc
 
 Keywords: Ocean City MD, St. Michaels MD, Northeastern University, Eastern Kentucky University, Michigan State University, police administration, community policing, Robert Sheehan, Academy of Criminal Justice Sciences, Jack Greene, Larry Hoover
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **AnnMarie Cordner:** Hello, welcome to the Oral History of Criminology Project. We're here today in New Orleans at the annual meeting of the Academy of Criminal Justice Sciences in 2018. My name is AnnMarie Cordner, and it's my great pleasure to interview Gary Cordner.
 

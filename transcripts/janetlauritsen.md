@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=bZ3WutXFefg
 
 Keywords: Crime victimization, University of Illinois, gender, policy-oriented research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the ASC, is proud to present a conversation with Janet Lauritsen. It's March 26, 2015. And we are recording this from Rick Rosenfeld's office, who's been kind enough to rent this space, at the University of Missouri at St. Louis.
 

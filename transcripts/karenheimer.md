@@ -23,7 +23,7 @@ Video: [With Stacy De Coster (2014)](<https://www.youtube.com/watch?v=4uZsNFnBHQ
 
 Keywords: USA, gender and violence, criminal punishment, criminology, race and imprisonment
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Stacy De Coster:** Hi, I'm Stacy De Coster. I'm honored to be here today to interview Karen Heimer as part of the American Society of Criminology's Oral History Project. We're in San Francisco for the 2014 Annual Meetings of the ASC. Professor Heimer is the outgoing Vice President of the ASC. She previously, has served as chair of the Section on Crime, Law, and Deviance for the ASA. She served as Executive Counselor of the ASC and has served on National Academy of Science panels on understanding crime trends and on measuring rape and sexual assault in VJS household surveys.
 

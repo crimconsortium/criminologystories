@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2013)](<https://www.youtube.com/watch?v=5YpbGfPwOgw
 
 Keywords: USA, violent crime, crime statistics, crime control policy, institutional anomie theory, crime trends
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the American Society of Criminology, is pleased to present to you an interview with Richard Rosenfeld. We're at the 2013 annual ASC meetings here in Atlanta. Just a brief introduction to Richard Rosenfeld for those of you who are just now being introduced to Rick Rosenfeld.
 

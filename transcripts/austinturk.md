@@ -23,7 +23,7 @@ Video: [With Richard Moran and Hugh Barlow (1996)](<https://www.youtube.com/watc
 
 Keywords: criminology theory, conflict, criminalization, South Africa, policing, political crime, death penalty
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Richard Moran:** Welcome. I'm Richard Moran, and we're going to be interviewing Austin Turk this morning for the American Society of Criminology's Project in Oral History. To my immediate right is Professor Austin Turk, and to his right is Professor Hugh Ballo from Southern Illinois University at Edwardsville.
 

@@ -23,7 +23,7 @@ Video: [With J.C. Barnes (2019)](<https://www.youtube.com/watch?v=m1zlat1tvP4>)
 
 Keywords: University of North Florida, qualitative criminology, program evaluation, evidence-based practices, University of Tennessee, University of South Carolina, University of Texas at San Antonio, Holly Miller, school safety, Richard Wright, mixed methods, theoretical criminology, program fidelity
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **J.C. Barnes:** I am J.C. Barnes. I'm an associate professor in the School of Criminal Justice at the University of Cincinnati. Today, it's my pleasure to be participating in the Oral History Criminology Project. The Oral History Criminology Project is an ongoing effort to preserve the accounts of prominent scholars regarding their role in shaping the evolution of the field of criminology and criminal justice. We're here in Baltimore, Maryland, attending the annual meeting of the Academy of Criminal Justice Sciences in March of 2019.
 

@@ -23,7 +23,7 @@ Video: [With John MacDonald (2017)](<https://www.youtube.com/watch?v=8oOc0qpwvQ0
 
 Keywords: University of Pennsylvania, University of Cambridge, University of Maryland, American Society of Criminology, police response to domestic violence, evidence-based policing, Yale University, police corruption, Kansas city patrol experiment, hot spots policing, experimental criminology, Robert Peel, August Vollmer, Jerry Lee, Stockholm Prize, police education, police executive education, crime harm index
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John MacDonald:** Welcome to the Oral History Project. We're here in Philadelphia at the American Society of Criminology meetings in 2017, and it's my honor to introduce Professor Lawrence Sherman from the University of Cambridge, University of Maryland. I'm John MacDonald, professor at the University of Pennsylvania, and we're going to be talking about Larry's lifetime work in criminology.
 

@@ -23,7 +23,7 @@ Video: [With Diana Fishbein (1996)](<https://www.youtube.com/watch?v=vaaCAWOWUbk
 
 Keywords: Crime Prevention Through Environmental Design (CPTED), biological theory, training at Indiana University, genetic influences on criminality
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Diana Fishbein:** Dr. Jeffery is going to be talking today about his early experiences and life experiences as a criminologist and how he has come to think about the issues of crime prevention and the interaction between the brain and the environment in criminal behavior. I guess we'll start with me, Dr. Jeff. Tell me, what was it about your early-life experiences that got you interested in the field of criminology or the issues of crime in the first place?
 

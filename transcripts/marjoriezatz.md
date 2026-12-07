@@ -23,7 +23,7 @@ Video: [With Nancy Rodriguez (2019)](<https://www.youtube.com/watch?v=YGWH5ddvxv
 
 Keywords: Indiana University, Arizona State University, University of California Merced, immigration policy, crime and victimization, race, gender, and juvenile and criminal court processing and sanctioning, Chicano gangs, Latin American legal systems, mentoring, administration, Racial Democracy Crime and Justice Network
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Nancy Rodriguez:** Hello, everyone. Welcome to the Oral History Criminology Project. We are here in San Francisco at the 75th Annual Meeting of the American Society of Criminology. My name is Nancy Rodriguez and I have the pleasure of interviewing Marjorie Zatz for the project. It is truly a privilege and an honor to be able to do this interview with Marjorie who is an amazing scholar, phenomenal mentor to so many, myself included. She is a collaborator and a dear friend.
 

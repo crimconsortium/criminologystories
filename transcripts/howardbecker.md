@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=26-il8_lKz0
 
 Keywords: Sociology of deviance, symbolic interactionism, music, piano, marijuana, University of Chicago, labeling, The Outsiders, Erving Goffman, micro versus macro approaches, qualitative research, institutional review boards (IRB)
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** August 17th 2015 with Howard S. Becker. We're out here in San Francisco at the San Francisco Institute of Art. Howie's been kind enough to carve out some space for us. Before we get to the substance of the interview, as usual, we'll begin with a brief introduction to his life's work. Before we do that, I think we should point you, anybody interested in additional materials on Howie's work, Howie actually operates, manages, a website, howardsbecker.com There's a plethora of materials out there that give you a better notion as to the totality of his work.
 

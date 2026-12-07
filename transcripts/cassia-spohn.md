@@ -23,7 +23,7 @@ Video: [With Eryn Nicole O’Neal (2019)](<https://www.youtube.com/watch?v=dBffx
 
 Keywords: University of Nebraska, Arizona State University, judicial decision-making, The Color of Justice (race, ethnicity, and crime), police and prosecution response to sexual assault, plea-bargaining decisions, rape law reform, sentencing policy and reform
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Eryn Nicole O’Neal:** Hello, my name is Dr. Erin Nicole O’Neal, and I'm here with my mentor and inspiration, Cassia Spohn, who will be contributing to the Oral History Criminology Project. We are here at the 2019 American Society of Criminology Annual Meeting in San Francisco. To begin, I just want to ask you a little bit about your current academic appointment and any major awards that you've received over your career, and what brought you here.
 

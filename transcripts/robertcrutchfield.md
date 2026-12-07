@@ -23,7 +23,7 @@ Video: [With Charis Kubrin (2016)](<https://www.youtube.com/watch?v=oKZ1AMaFowY>
 
 Keywords: Vanderbilt University, University of Washington, labor markets, economic opportunity and crime, race and ethnicity, Racial Democracy, Crime & Justice Network
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Charis Kubrin:** Hello, and welcome to the Oral History Project of Criminology. I am Charis Kubrin, and I am here to interview Professor Robert D. Crutchfield. We are in New Orleans for the 2016 American Society of Criminology meeting. Today we're going to talk about the life and distinguished career of Professor Crutchfield, and as one of his early students, not the earliest, but early, I'm very excited and honored to be able to do this. Just a quick introduction before we get into the questions. Robert Crutchfield is Professor Emeritus in the Department of Sociology at the University of Washington with affiliations in American Ethnic Studies and Social Work.
 

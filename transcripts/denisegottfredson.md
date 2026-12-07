@@ -23,7 +23,7 @@ Video: [With Allison Payne (2015)](<https://www.youtube.com/watch?v=SKKR8yMQwjA>
 
 Keywords: school environment and crime, victimization, delinquency, policy-oriented research, experimental design
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Allison Payne:** I'm Allison Payne, a professor of criminology at Villanova University. Today is Friday, November 20th. We're at the 2015 ASC meetings in Washington, DC, and I have the distinct pleasure of interviewing Denise Gottfredson for the Oral History Criminology Project. Denise has been an enormous influence on my life, starting when I was a graduate student at the University of Maryland, and I can confidently say that she has had the same impact on many other people's lives, as well as on the field of criminology in general.
 
