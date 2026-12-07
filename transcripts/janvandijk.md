@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2013)](<https://www.youtube.com/watch?v=JldMArvtMzY>)
 
 Keywords: Netherlands, transnational crime, victimology, organized crime, United Nations
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** I'd like to welcome you to an oral history interview. This is Jay Albanese, and I'm pleased to be with distinguished criminologist, Jan van Dijk, from the Netherlands. We are in Budapest, Hungary, at the meetings of the European Society of Criminology. The oral history interviews has a purpose to find, orally, to learn about the life and careers and thinking of well-known criminologists around the world. I'm very pleased to be with Jan Van Dijk today. Let's start at some of the beginnings. It was back in the 1970s, you got a law degree from the University of Leiden.
 

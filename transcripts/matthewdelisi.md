@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2018)](<https://www.youtube.com/watch?v=p24dfFET88Y
 
 Keywords: Iowa State University, Academy of Criminal Justice Sciences, Journal of Criminal Justice, Psychopathy and crime, career criminals, biosocial criminology, violent behavior, life-course criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project in conjunction with the Academy of Criminal Justice Sciences is pleased to present the conversation today with Matt DeLisi. We're joining him in his office here at the Iowa State University in East Hall. It's May 19th, 2018. Just a brief rundown of some of the major highlights of his career for those of you who are yet to familiarize yourself with his work. We'll begin with his education. 1995, earned a B.A. in policy studies, graduating magna cum laude from Syracuse University. That's Maxwell?
 

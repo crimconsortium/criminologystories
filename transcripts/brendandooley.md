@@ -23,7 +23,7 @@ Video: [With Marco Calaresu (2026)](<https://www.youtube.com/watch?v=krPQcjXFAMg
 
 Keywords: Oral History Criminology Project, intellectual history, American Society of Criminology, oral history methodology, sociology of knowledge
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Marco Calaresu:** Good morning. My name is Marco Calaresu, associate professor in the Department of Law, University of Sassari, Italy. We are in Milan today, Italy. 29th--
 

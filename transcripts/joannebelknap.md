@@ -23,7 +23,7 @@ Video: [With Helen Eigenberg (2018)](<https://www.youtube.com/watch?v=vYAH9AB6hd
 
 Keywords: University of Colorado, Michigan State University, University of Cincinnati, ethnic studies, mentoring, corrections, prisons, domestic violence, childhood trauma impacts, violence against women, mental illness and jail, gender, race, intersectionality, American Society of Criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Helen Eigenberg:** Hello. Welcome to the Oral History of Criminology Project. We're here today in Atlanta at the meeting of the American Society of Criminology on November 15, 2018. My name is Helen Eigenberg and here to interview Joanne Belknap, and we're going to talk about her life and distinguished career in criminology and criminal justice.
 

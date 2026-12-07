@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2014)](<https://www.youtube.com/watch?v=lnubZzl2WfI>)
 
 Keywords: Germany, criminal law, comparative, transnational, criminology in Europe
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** All right, I'd like to welcome you to the Oral History Project of Criminology. I'm very pleased to have with me, my name is Jay Albanese, I am with Hans-Jürgen Körner, a distinguished scholar in criminology, and we're going to talk about his life and career. I'm very pleased that you're with us, and I'm very pleased that Hans was able to be here with us. I have some questions for our conversation here about your life and work. Let me start. I see you were born in Germany during World War II. Yes. How did that impact your childhood?
 

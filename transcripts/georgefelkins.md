@@ -23,7 +23,7 @@ Video: [With Frank Taylor and Harold Becker (1996)](<https://www.youtube.com/wat
 
 Keywords: Law enforcement and corrections in the State of California, Criminal Justice and the demise of the department at University of California Berkeley
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Frank Taylor:** Good afternoon. I'm Frank Taylor. I'm Project Director for the Oral History of Criminology and Criminal Justice. It's a joint project of the American Society of Criminology, and the Academy of Criminal Justice Science. Today, we have two distinguished scholars with us. We have George Falkins, who has recently retired from Claremont Graduate School, and we have Harold Becker from Long Beach State in California. They have been colleagues together for many years, started out together at Long Beach. Their careers have been long, and distinguished.
 

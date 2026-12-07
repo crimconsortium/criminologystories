@@ -23,7 +23,7 @@ Video: [With Craig Hemmens (2022)](<https://www.youtube.com/watch?v=C-7ARYgaZnQ>
 
 Keywords: policing and use of force, communities and crime, Supreme Court jurisprudence, mentoring, Chicago School, corrections, chaos theory, teaching statistics
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Craig Hemmens:** Hello. Welcome to the All History of Criminology Project. My name is Craig Hemmens. We're here at the Las Vegas meeting of ACJS in 2022, and I'm pleased to interview Dr. Jeff Walker of the University of Alabama, Birmingham, about his life and distinguished career in criminology and criminal justice. Dr. Walker, I'll start off by asking you to recite your degrees, some of your career accomplishments, and awards.
 

@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2015)](<https://www.youtube.com/watch?v=KFzxtkWiPsY>)
 
 Keywords: Spain, gender violence, discrimination, offender re-integration, criminal records, criminology in Europe
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Hello, welcome to the Oral History Project of Criminology. I am here to interview Elena Larrauri from Spain. We are in Porto, Portugal for the meeting of the European Society of Criminology, and we're going to talk about the life and distinguished career of Elena. She is a professor of criminal law and criminology at the University of Pompeu Fabra in Barcelona. She has a wide variety of research interests that we are going to talk about here. She's a distinguished scholar, having been awarded the Fulbright Scholar, the Humboldt Prize. She's been a fellow at Oxford University, visiting professor in several places in the United States and elsewhere. This gives us a great opportunity to talk about her life, work, and background. Thank you for joining us. First question, you earned your academic degrees in Spain during the 1980s. What got you moving into criminology? Because back in the 1980s, criminology was quite different than it is today.
 

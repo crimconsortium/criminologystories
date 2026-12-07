@@ -23,7 +23,7 @@ Video: [With Cheryl Lero Jonson (2012)](<https://www.youtube.com/watch?v=Rki-xk_
 
 Keywords: deterrence, corrections, heterogeneity in offending, imprisonment and crime, research influencing policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Cheryl Lero Jonson:** Hello, and welcome to the Oral History Project. We are at ASC in Chicago on November 15, 2012, and we are pleased to have a conversation with Dr. Daniel Nagin. Just to give a little background on Dr. Nagin, he did his undergrad and graduate work at Carnegie Mellon, and he's now currently a university professor at Carnegie Mellon.
 

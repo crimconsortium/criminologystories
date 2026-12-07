@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2015)](<https://www.youtube.com/watch?v=yQ-gva03AHY
 
 Keywords: Yale University, police conduct, behavior of law, sociology of knowledge, pure sociology, social structure, social control, theory in sociology and criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The American Society of Criminology, in conjunction with the Oral History and Criminology Project, is pleased to present to you an interview with Donald Black. We're joining Donald Black in his office here at the University of Virginia on May 4th, 2015. Before we get to the content of what Donald Black has offered over the course of his career, I think it's important for us to give a brief sketch here in terms of some highlights of Donald Black, the place in the intellectual firmament, so to speak.
 

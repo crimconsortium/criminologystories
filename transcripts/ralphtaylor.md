@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2023)](<https://www.youtube.com/watch?v=71IRe5tgP2M
 
 Keywords: Johns Hopkins University, Temple University, physical environment and crime, the impact of crime on communities, urban neighborhoods, community criminology, social ecology and crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** Hi, I'm Brendan Dooley with the Oral History and Criminology Project. We're here today at the 2023 Annual Meetings of the American Society of Criminology, and we're joined by Ralph B. Breck Taylor. Just a brief bit of background here on Dr. Taylor here, for those who may not necessarily be super familiar with his academic output, his profile.
 

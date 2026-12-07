@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2012)](<https://www.youtube.com/watch?v=Fxthyb_dV1A
 
 Keywords: USA, Ohio State, violence, homicide, gender and delinquency, terrorism, policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** It's August 2012, and the Oral History Criminology Project, in collaboration with the American Society of Criminology, is pleased to bring you a conversation with Margaret Zahn. We come to you from her office here at North Carolina State University, where she's been professor of sociology since 1995. Throughout the course of her career, she's been recognized for her work in a variety of capacities, one of which was she was ASC president in 1998, also the same year in which she was awarded fellowship in the organization.
 

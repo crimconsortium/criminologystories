@@ -23,7 +23,7 @@ Video: [With Frank Scarpitti (1996)](<https://www.youtube.com/watch?v=sUa1YnLEsV
 
 Keywords: Containment Theory, Chicago School, social Disorganization, corrections, early research on violence, correctional research, delinquency
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Frank Scarpitti:** Later, Si, you worked with John Conrad and others researching violence and the violent offender. What were the most meaningful findings of that research effort?
 

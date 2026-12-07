@@ -31,7 +31,7 @@ Video: [With Merry Morash (2014)](<https://www.youtube.com/watch?v=jI3zNleyr3I>)
 
 Keywords: USA, girls and delinquency, juvenile justice system, labelling, aggression, feminist scholars
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Merry Morash:** I'm Merry Morash, a professor at the School of Criminal Justice, Michigan State University, and we're here today in San Francisco at the American Society of Criminology meetings, and I'm here to interview Meda Chesney-Lind, a good friend of mine, a colleague, and someone who's had an enormous impact on criminology as a field.
 

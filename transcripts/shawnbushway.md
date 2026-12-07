@@ -23,7 +23,7 @@ Video: [With Megan Denver (2025)](<https://www.youtube.com/watch?v=2l6SgJ7ek24>)
 
 Keywords: Buffalo, New York; Notre Dame University; economics, crime, and policy; Carnegie-Mellon University; desistance; work and crime; recidivism; RAND Corporation
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Megan Denver:** Hi, everyone. We are here in Washington, DC at the ASC conference. My name is Megan Denver. I'm an associate professor at Northeastern University, and I'm thrilled to be interviewing Shawn Bushway today for the Oral History Project. Shawn is a full professor at the University at Albany.
 

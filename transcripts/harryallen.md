@@ -23,7 +23,7 @@ Video: [With Edward Latessa (1996)](<https://www.youtube.com/watch?v=wX1f3YgU7gM
 
 Keywords: Corrections in America, efforts to combine corrections and terrorism research, training at Vanderbilt and Ohio State (Walter Reckless), mentoring
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Edward Latessa:** I'm Ed Latessa from the University of Cincinnati, and this is Harry Allen from San Jose State University. Harry is a former president of the American Society of Criminology and also former president of the Academy of Criminal Justice Sciences. Harry, first question is to ask how you came to become involved in criminology and criminal justice.
 

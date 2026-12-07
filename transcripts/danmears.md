@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2025)](<https://www.youtube.com/watch?v=T8UtmFt_eGY
 
 Keywords: University of Texas-Austin, criminal justice reform, deterrence theory, Florida State University, criminal justice policy, public criminology, evaluation research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History of Criminology Project, in conjunction with the American Society of Criminology, is pleased to present an interview conversation with Daniel P. Mears. We're here at the annual meetings of the ASC 2025 of room 12. First, I'm going to provide, as per usual, a little bit of background for those of you who are, as yet, unfamiliar with Dr. Mears' work, to kind of ease us into our conversation here and provide some context.
 

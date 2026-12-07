@@ -23,7 +23,7 @@ Video: [With Rosemary Barberet (2015)](<https://www.youtube.com/watch?v=xF6yR6wi
 
 Keywords: Canada, UK Home Office, policy research, comparative work, International Centre for the Prevention of Crime, community safety, international approaches, good practices, grey literature, gender
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Rosemary Barberet:** Hello. Welcome to the Oral History of Criminology Project. We are here today in Doha, Qatar, at the 13th United Nations Crime Congress in 2015. My name is Rosemary Barberet, and today I'm going to be interviewing Margaret Shaw from Canada about her life and distinguished career in criminology and criminal justice. Margaret, I've been pleased to know you, I think, for a considerable amount of time, and I call you a friend. I'm very happy to be interviewing you today. I'm wondering if you could tell us how you became involved in criminology.
 

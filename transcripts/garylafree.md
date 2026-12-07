@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2012)](<https://www.youtube.com/watch?v=qTFnr7Jt_Z4
 
 Keywords: USA, Indiana University, Criminal justice processing and legitimacy, homicide, global terrorism
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History and Chronology Project is pleased to present to you a conversation with Gary LaFree. We come to you here in March 2012 from his office here in the START Center, where he's director of the National Center for the Study of Terrorism and Responses to Terrorism. He's also a founding member of the Democracy Collaborative here at the University of Maryland. Prior to coming to the University of Maryland, he spent 21 years or so at the University of New Mexico where he worked his way from assistant professor all the way up to emeritus in the sociology department. While at the University of New Mexico, he also acted as director of the Institute for Social Research and also directed the New Mexico Criminal Justice Statistical Analysis Center at the Institute for Criminal Justice Studies.
 

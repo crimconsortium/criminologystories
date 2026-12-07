@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2016)](<https://www.youtube.com/watch?v=SmcVIBA_d7w
 
 Keywords: United Kingdom, University of Southern California, Sanford Mednick, biological basis of anti-social behavior, schizophrenia, brain imaging, social versus biological causes of criminal behavior
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History Criminology Project, in conjunction with the American Society of Criminology, is pleased to present a conversation today, October 14th, 2016, with Adrian Raine. He's been kind enough to grant us space here at the Jerry Lee Center for Criminology at the University of Pennsylvania, where he currently serves as a university professor. Before we get into sort of the nuts and bolts of the nitty-gritty of his life and his career, just for the record, a brief introduction to those who have not had the pleasure of meeting Adrian.
 

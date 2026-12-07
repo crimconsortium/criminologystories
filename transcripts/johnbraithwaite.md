@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2022)](<https://www.youtube.com/watch?v=ScuhVa3XDgA>)
 
 Keywords: University of Queensland, Australian National University, Australian Institute of Criminology, corporate crime and business regulation, restorative justice, peacebuilding, criminology theory, macrocriminology, predatory peace, consultancies, student advisement, conversation, the role of universities, personal history influences
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Hello. Welcome to the Oral History Project of Criminology. We're coming to you today from Atlanta, Georgia, at the annual meeting of the American Society of Criminology. I am Jay Albanese. I am very pleased to have with me John Braithwaite, distinguished scholar, Australian scholar, in criminology to talk about his life and career.
 

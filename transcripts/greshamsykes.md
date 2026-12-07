@@ -23,7 +23,7 @@ Video: [With Robert Heiner (1997)](<https://www.youtube.com/watch?v=wtfaK29W6V0>
 
 Keywords: corrections, imprisonment, techniques of neutralization, the evolution of sociology/ criminology’s science, ethnographic work for Society of Captives, the state of prisons
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Robert Heiner:** Great. When I talk about the pains of imprisonment in class and the massive assault that it represents on the self, or the prison inflicts on the self, the prison experience, the students could care less. They think the more pain the better, and you must have confronted that when you were teaching. How did you respond and would you respond any differently today?
 

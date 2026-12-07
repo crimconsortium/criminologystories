@@ -23,7 +23,7 @@ Video: [With William Wells (2018)](<https://www.youtube.com/watch?v=MwZHT51IE_U>
 
 Keywords: Michigan State University, Sam Houston State University, Academy of Criminal Justice Sciences, Police Crime Control Strategies, Law Enforcement Management Institute of Texas, Improving Police Response to Mental Illness, Higher Education in criminal justice, Criminal Research Information Management Evaluation System
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **William Wells:** Here today at Sam Houston State University with Larry Hoover, who's a distinguished professor in the Department of Criminal Justice and Criminology. Dr. Hoover received his PhD from Michigan State in 1974, and in that same year, he worked to develop the Criminal Justice Graduate Education Program at Michigan State with assistance from the Law Enforcement Assistance Administration, otherwise known as the LEAA.
 

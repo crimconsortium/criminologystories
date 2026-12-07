@@ -23,7 +23,7 @@ Video: [With Rolf Loeber (1997)](<https://www.youtube.com/watch?v=Ulh1Ajwmftc>)
 
 Keywords: England, developmental research , Cambridge longitudinal study, European and American criminology, research collaborations
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Rolf Loeber:** Okay. David it’s great to sit together and review some things of your life. And particularly why you choose to eventually become a criminologist, a psychological criminologist.
 

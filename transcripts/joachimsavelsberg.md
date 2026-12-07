@@ -23,7 +23,7 @@ Video: [With Ryan King (2016)](<https://www.youtube.com/watch?v=jQRGDg7iPr4>)
 
 Keywords: Germany, sentencing, white collar crime, human rights, genocide, punishment, comparative criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Ryan King:** Hello. My name is Ryan King, and I'm here today at the 2016 meetings of the American Society of Criminology, where I have the pleasure of interviewing Professor Joachim J. Savelsberg of the University of Minnesota. As a bit of background, Professor Savelsberg was born in 1951 in Werner, Germany, in the northwestern part of the country. He earned his Diplom, which is the equivalent of an American Master's degree, in Sociology from the University of Cologne in 1978, and four years later, in 1982, received his Doctorate from the University of Trier in the Federal Republic of Germany.
 

@@ -23,7 +23,7 @@ Video: [With Sally Simpson (2022)](<https://www.youtube.com/watch?v=3q1zFQFVaYw>
 
 Keywords: Western Michigan University, intimate partner violence, University of Tennessee, life-course criminology, white collar and corporate crime, "Denying the Guilty Mind", White Collar Crime: An Opportunity Perspective, University of Cincinnati
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Sally Simpson:** Hi, my name is Sally Simpson. I am here with Mike Benson, and we are here at the 2022 American Society of Criminology annual meeting. I have the distinct pleasure today of interviewing Mike for the Oral History Criminology Project. We're going to start with a description of Mike's scholarly productivity, his academic credentials, as well as his academic appointments. By way of introduction, I should tell you that he is an emeritus faculty member at currently, I guess. [laughs] He's emeritus faculty member in the School of Criminal Justice at the University of Cincinnati.
 

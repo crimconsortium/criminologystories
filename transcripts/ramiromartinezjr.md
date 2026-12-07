@@ -23,7 +23,7 @@ Video: [With Eric Stewart (2019)](<https://www.youtube.com/watch?v=szZRZAVnbbo>)
 
 Keywords: Ohio State University, Texas State University, Latino Homicide, Ruth Peterson, Robert Bursik, Race and Ethnicity, Immigration and Crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Eric Stewart:** Welcome. Exciting day here. I'm Eric Stewart, and I'm going to be interviewing Ramiro Martinez for the oral history project, and go way back with Dr. Martinez. Just a little bit in terms of background, Dr. Martinez received his PhD from Ohio State, his master's degree from Southwest Texas State, undergrad degree from Southwest Texas State-- oh, University.
 

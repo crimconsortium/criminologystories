@@ -23,7 +23,7 @@ Video: [With Robert Sampson (2003)](<https://www.youtube.com/watch?v=NzpSdPBthwc
 
 Keywords: President's Crime Commission (1967), operations research in criminal justice, career criminal research, racial disparities in prison, research collaborators
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Robert Sampson:** Hello. My name is Robert Sampson and I’m a Professor of Sociology at Harvard University. Today is Thursday, November 20, 2003. We’re here to interview Dr. Alfred Blumstein, one of the most eminent criminologists of our time. Professor Blumstein is a former President of the American Society of Criminology and he is currently a University Professor at Carnegie-Mellon University and has been for many years. I thought it would be interesting to start off today’s conversation and ask a little bit about the background that you have. Could you tell us a little bit about your personal background.
 

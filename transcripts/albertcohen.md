@@ -23,7 +23,7 @@ Video: [With John Laub (1997)](<https://www.youtube.com/watch?v=KQ_8D5pfy30>)
 
 Keywords: strain theory, youth gang formation, theory of delinquent gangs, training at Harvard under Robert Merton, training at Indiana University under Edwin Sutherland
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John Laub:** We’re here today with Albert Cohen, Professor of Sociology at the University of Connecticut until his retirement in 1988. Professor Cohen has had a long and distinguished career in criminology, especially criminological theory. In fact he wrote one of the classic monographs in the field entitled *Delinquent Boys*, which was published in 1955, more than forty years ago. We will discuss this seminal work along with other significant contributions by Professor Cohen. For the record, I should say we’re here at the American Society of Criminology meeting, November 20<sup>th</sup>, 1997. And this interview is being conducted for the Oral Histories Project. I’d like to start by asking you Al, how’d you get involved in criminology?
 

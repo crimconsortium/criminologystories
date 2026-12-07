@@ -40,7 +40,7 @@ Video: [With Robert Meier (2003)](<https://www.youtube.com/watch?v=qiPAXVUzt34>)
 
 Keywords: white collar crime, Edwin Sutherland, the state of theory
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>. This transcript is for the interview, not the student panel.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>. This transcript is for the interview, not the student panel.</sup>
 
 PART 1
 

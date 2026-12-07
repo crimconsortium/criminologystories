@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2012)](<https://www.youtube.com/watch?v=CMX7pPgVvbY
 
 Keywords: control-balance theory, deterrence and control theory, theory testing, Jack Gibbs, social order in prison, criminology and biology, policy
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History and Criminology Project, in conjunction with the American Society of Criminology, is pleased to present a conversation with Charles Tittle. We come to you in June 2012 from his office here at NC State where you have retained the title of professor since the year of 2000. Also, for purposes of the record here, it should be noted that looking across the wall here, there's your Southern Law Award that you earned in 1998. You've been recognized as an ASC Fellow, and you also, importantly, served as a *Criminology*'s editor of flagship journal from 1992 to 1997. We hope to cover a lot of this within the context of our discussion about the life and times of Charles Tittle. Before you became the world-famous criminologist that you are, you were just an undergraduate at, correct me-- What's the name of your undergraduate, Ouachita?
 

@@ -23,7 +23,7 @@ Video: [With Michael Tonry (1996)](<https://www.youtube.com/watch?v=l1OHSX5A6bw>
 
 Keywords: Sentencing policy, death penalty in Sri Lanka, studying under Hermann Mannheim, Book: *The Honest Politician’s Guide to Crime Control*, prison programming, the insanity defense
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Frank Taylor:** Hello, my name is Frank Taylor, Project Director of the Oral History of Criminology and Criminal Justice. I'm speaking to you today from Chicago, Illinois. The date is November 21st, 1996. Today we're going to be listening to an interview with Norval Morris.
 

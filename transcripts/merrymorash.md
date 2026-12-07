@@ -23,7 +23,7 @@ Video: [With Marva Goodson-Miller (2021)](<https://www.youtube.com/watch?v=Z-nv6
 
 Keywords: gender and crime, battered women, juvenile justice, women in the criminal justice system
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Marva Goodson-Miller:** Hello, welcome to the Oral History Criminology Project. We are here in Chicago at the 76th Annual American Society of Criminology Conference in November 2021. My name is Marva Goodson-Miller and I am here with Merry Morash. She has had a remarkable career. Her work focuses on gender crime and justice with consideration for the intersection of race and class. She has published books and articles on women and girls in the juvenile justice system, on the experiences of battered women who have immigrated to the United States, and on women who work as police. She has also done extensive research on juvenile delinquency and the juvenile justice system.
 

@@ -23,7 +23,7 @@ Video: [With John Hepburn (2018)](<https://www.youtube.com/watch?v=CdUIqA91oCg>)
 
 Keywords: Indiana University, Michigan State University, Claremont, Dayton, University of Tulsa, University of Wisconsin Milwaukee, SUNY College at Buffalo, California the University San Bernadine, history of criminal justice, Academy of Criminal Justice Sciences, Gordon Meisner, Justice Quarterly
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John Hepburn:** Hello, welcome to the Oral History of Criminology Project. We're here today in New Orleans at the meeting of the Academy of Criminal Justice Sciences in February of 2018. My name is John Hepburn. I'm pleased to interview John Conley about his life, his distinguished career in criminology and criminal justice, and his pivotal role in the creation of the Academy. John, let's begin with the first and the easiest question, and that is discuss a little bit about your academic background. I know you were in the military, the Air Force, in the mid-'60s, and then you started college after that?
 

@@ -23,7 +23,7 @@ Video: [With Jay Albanese (1997)](<https://www.youtube.com/watch?v=9a3owIr5EAk>)
 
 Keywords: female criminality, Book: *Sisters in Crime*, international criminology (*Nations Not Obsessed with Crime*), the founding of the School of Criminal Justice at Rutgers University
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Hello, welcome to the Oral History Project in Criminology and Criminal Justice. We come to you today from Philadelphia, Pennsylvania, on the campus of the University of Pennsylvania. My name is Jay Albanese. Today, I have the pleasure of interviewing Dr. Freda Adler about her life and career. There's so much to talk about. It's hard to know where to start, but it seemed like it all began for you during the 1950s when the field of criminology and criminal justice was really hardly recognized, and women were conspicuously absent. How did you get involved?
 

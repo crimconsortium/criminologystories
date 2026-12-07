@@ -23,7 +23,7 @@ Video: [With Heith Copes (2011)](<https://www.youtube.com/watch?v=DEJj5QcnflE>)
 
 Keywords: qualitative research, white collar crime, active offender research, prison sociologist, Great Pretenders, class and crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Heith Copes:** I'm Heith Copes. I've been asked to take part in the Oral History of Criminology Project. The aim of the project is to preserve an account of the development of the field's ideas through recording retrospectives provided by its decorated scholars for future generations. Today we'll be speaking with Neal Shover, who's probably best known for his ethnographic research and his theoretical insights into crime as choice.
 

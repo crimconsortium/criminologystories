@@ -23,7 +23,7 @@ Video: [With Brent Smith (2012)](<https://www.youtube.com/watch?v=MxeojoVUR98>)
 
 Keywords: USA, Ohio State, corrections, youth gang research, wrongful convictions
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brent Smith:** I'm Brent Smith, Chair of the Department of Sociology and Criminal Justice at the University of Arkansas, and we're here at the American Society of Criminology meeting in November 2012 in Chicago, Illinois, to interview Dr. C. Ronald Huff as part of the ASC Oral History Project. Ronald has had a very illustrious career as a criminologist. He received his Master's in Social Work from the University of Michigan in 1970 and then received his PhD in Sociology from The Ohio State University in 1974. Notice that I said The Ohio State University.
 

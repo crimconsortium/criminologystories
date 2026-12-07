@@ -23,7 +23,7 @@ Video: [With Cheryl Maxson (2017)](<https://www.youtube.com/watch?v=uyE_bhOGJug>
 
 Keywords: University of Southern California, Reid College, street gangs, delinquency, diversion programs, self-reported delinquency, police response to gangs, labelling theory, funding cycles, public policy and gangs, Eurogang Project
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Cheryl Maxson:** I'm Cheryl Maxson and I have the pleasure to interview Malcolm W Klein for the ASC Oral History Project. It's March 17th, 2017. Happy St. Pat's Day.
 

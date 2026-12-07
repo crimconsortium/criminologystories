@@ -23,7 +23,7 @@ Video: [With Frank Scarpitti (1996)](<https://www.youtube.com/watch?v=Oiz27R5hwl
 
 Keywords: Drugs, ethnographic research, drug research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Frank Scarpitti:** From the University of Delaware, and I'm pleased today to participate in the Oral History Project. We're going to be interviewing Prof. Jim Inciardi of the University of Delaware, who has been a colleague and friend of mine for a number of years. Jim, welcome to the Oral History Project.
 

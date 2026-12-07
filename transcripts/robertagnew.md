@@ -23,7 +23,7 @@ Video: [With Timothy Brezina (2014)](<https://www.youtube.com/watch?v=wTv716Fi7F
 
 Keywords: USA, criminology, general strain theory, theory integration, climate change
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Timothy Brezina:** Today, we enjoy a conversation with Robert Agnew, and before we begin our conversation, I'll begin by sharing just a few highlights from Dr. Agnew's career. Dr. Agnew is best known for the development of General strain theory, which did much to revitalize the strain theory tradition in criminology, at a time when strain theory had lost much of its former influence.
 

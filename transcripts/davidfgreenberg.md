@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2017)](<https://www.youtube.com/watch?v=8iAN6aG-5kE
 
 Keywords: University of Chicago, Columbia College, Struggle for Justice, Committee for the Study of Incarceration, Andrew von Hirsch, Caleb Foote, John Irwin, New York University, Carnegie Mellon University, incapacitation, prediction, rehabilitation, deterrence, linear panel analysis, quantitative methodology, age distribution of crime, crime over the life course, strain theory, Travis Hirschi, Donald Black, homosexuality, Marxism and other explanations of crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** We're here in Philadelphia at the annual meetings of the ASC, and it's November 17, 2017. It's a bit of a prelude in some of the background, and we'd like to get some things on the record to illustrate to you the importance, the bona fides and the credentials that David Greenberg brings to this interview, as well as the field in general. He studied physics throughout his academic career, his formal academic training I should say, earning a BS, an MS, and a PhD all from the University of Chicago. The PhD conferred in 1969.
 

@@ -23,7 +23,7 @@ Video: [With Cheryl Lero Jonson (2022)](<https://www.youtube.com/watch?v=R2BSfIl
 
 Keywords: Columbia University, Richard Cloward, criminological theory, corrections and rehabilitation, University of Cincinnati, white collar and corporate crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Cheryl Lero Jonson:** Hello, everyone. My name is Cheryl Lero Jonson, and I'm an associate professor of criminal justice at Xavier University. Today is July 20, 2022, and I am pleased to be in Cincinnati, Ohio, to interview Francis T. Cullen for the Oral History of Criminology Project in conjunction with the American Society of Criminology. Before we begin, let me provide some background on Professor Cullen. Professor Cullen is a distinguished research professor emeritus and senior research associate in the School of Criminal Justice at the University of Cincinnati, where he also holds a joint appointment in sociology.
 

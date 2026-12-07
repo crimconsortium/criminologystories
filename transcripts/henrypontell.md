@@ -23,7 +23,7 @@ Video: [With Adam Ghazi-Tehrani (2022)](<https://www.youtube.com/watch?v=00c-Tks
 
 Keywords: SUNY-Stony Brook, deterrence theory, University California-Irvine, white collar and corporate crime, Gilbert Geis, health care fraud, John Jay College of Criminal Justice
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Adam Ghazi-Tehrani:** Hello and welcome from the 2022 ASC Conference here in Atlanta. I'm Dr. Adam Ghazi‑Tehrani. I'm here with Dr. Henry Pontell. He has degrees in sociology from Stony Brook University, a BA, MA, and PhD. He is professor emeritus in the Department of Criminology, Law, and Society at the University of California, Irvine, and is a distinguished university professor in the Department of Sociology at John Jay College of Criminal Justice.
 

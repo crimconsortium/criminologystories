@@ -23,7 +23,7 @@ Video: [With Ljiljana Stevkovic (2015)](<https://www.youtube.com/watch?v=mmV4pfW
 
 Keywords: Serbia, victimology, gender-based violence, peace and conflict studies, criminology in Europe
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Ljiljana Stevković:** Hello. Welcome to the Oral History of Criminology Project. We are here today in Porto, Portugal, at the meeting of European Society of Criminology in 2015. My name is Ljiljana Stevković, and I am pleased to interview Vesna Nikolic-Ristanović from Serbia about her life and distinguished career in criminology. Hello, Vesna.
 

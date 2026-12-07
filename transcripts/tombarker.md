@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2018)](<https://www.youtube.com/watch?v=gvoNeT5Ov9Y>)
 
 Keywords: policing, Alabama, Mississippi, police corruption, outlaw motorcycle gangs, organized crime, writing, Academy of Criminal Justice Sciences, oralhistoryofcriminology.org
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jay Albanese:** Welcome to the Oral History of Criminology. We're here at the Academy of Criminal Justice Sciences meetings in New Orleans in 2018. I'm pleased to be with Dr. Tom Barker, a distinguished criminologist who's done all kinds of things over his career and we're going to talk a bit about that over the next period of time. Tom, you've had a remarkable career when you look at it. You've written 10-plus books, you've started off as a practitioner and you're still writing at a very high rate. We want to share with the viewers some of your influences, your motivations, and what makes you tick as a human being. Let's start at the beginning. You were born right at the outset of World War II in Birmingham, Alabama.
 

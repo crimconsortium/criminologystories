@@ -23,7 +23,7 @@ Video: [With Jeremy Carter (2017)](<https://www.youtube.com/watch?v=T9gWQwbxYZY>
 
 Keywords: Kansas City Police Department, Sam Houston State University, Michigan State University, community policing, intelligence-led policing, homicide investigation, policy research, Academy of Criminal Justice Sciences
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Jeremy Carter:** Hello. Welcome to the Oral History of Criminology Project. Today we're here in Kansas City, Missouri at the meeting of the Academy of Criminal Justice Sciences in 2017. My name is Jeremy Carter and I'm pleased to interview Dr. David L. Carter from Michigan State University about his life as a distinguished criminologist in the field of criminology and criminal justice. This is a unique experience for me, as not only being a faculty member and a scholar in criminology and criminal justice myself, but also being that David is my father. To begin, I'll provide a brief overview of David's illustrious career to date and then we will get into getting some of his insights.
 

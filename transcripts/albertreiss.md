@@ -23,7 +23,7 @@ Video: [With Lawrence Sherman (1995)](<https://www.youtube.com/watch?v=wVaUZJSCa
 
 Keywords: Studying at Chicago, personal and social controls, victimization studies (serial victimization), police/public interaction, police corruption, “The Social Integration of Queers and Peers” (labeling theory), observational research, co-offending
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Lawrence Sherman:** We're here today with Albert Reiss, the William Graham Sumner Professor of Sociology Emeritus at Yale University. Professor Reiss is the only person in history who's been president of both the American Society of Criminology and the International Society of Criminology. Perhaps the reason that he attained that status has to do with his being one of the last, if indeed only, renaissance people in our field who's made major contributions in the areas of theory, in the areas of research methods, and in empirical discoveries about crime and crime control.
 

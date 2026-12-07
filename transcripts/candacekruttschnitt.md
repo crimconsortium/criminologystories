@@ -23,7 +23,7 @@ Video: [With Sally Simpson (2017)](<https://www.youtube.com/watch?v=EFOApkgY1zE>
 
 Keywords: University of California at Berkeley, Yale University, Donald Black, gender and crime, sentencing, imprisonment of women, women’s experiences with violence and as crime victims, the Netherlands
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Sally Simpson:** Hello. Welcome to the Oral History Criminology Project. We are here today in Philadelphia at the American Society of Criminology meetings in 2017. My name is Sally Simpson and I am pleased to interview Candace Kruttschnitt of the University of Toronto about her life and distinguished career in criminology and criminal justice. By way of introduction, Candace, I am going to say a little bit about your position, your past positions, your education, your honors, and then I'm going to ask you whether I have missed something that you would like me to emphasize. By way of introduction, Candace Kruttschnitt is currently a Professor of sociology at the University of Toronto.
 

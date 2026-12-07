@@ -23,7 +23,7 @@ Video: [With Johnny Rice (2025)](<https://www.youtube.com/watch?v=gq8RjRR5wAA>)
 
 Keywords: Indiana University Pennsylvania, WEB DuBois, University of Baltimore, Penn State-Harrisburg, African American contributions to criminological theory, historical criminology, racial profiling
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Dr. Johnny Rice II:** My name is Dr. Johnny Rice II. I'm associate professor in the Department of Criminal Justice at Coppin State University, a historically Black college and university, HBCU, in Baltimore, Maryland. I was excited to be afforded the opportunity to participate in the World History Criminology project and to interview a distinguished criminologist, Dr. Shaun Gabbidon.
 

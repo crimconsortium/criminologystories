@@ -23,7 +23,7 @@ Video: [With Albert Cohen (1997)](<https://www.youtube.com/watch?v=Wdgfg485ekU>)
 
 Keywords: Anomie theory, social structure and anomie, functional analysis, anomie and strain, reactions to Hirschi, developments within the anomie tradition (Agnew), white collar crime
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Albert Cohen:** Today is May 15, 1997. I'm speaking to you from John Jay College of Criminal Justice. We are very pleased on this day to have an interview with Dr. Robert Merton, conducted by a former student, Albert Cohen. It is very much worth noting that this will be the first interview on Oral History that Robert has granted, and we are extremely pleased to have him and Albert this day. Thank you. Go ahead.
 

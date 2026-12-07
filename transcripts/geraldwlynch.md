@@ -23,7 +23,7 @@ Video: [With Todd Clear (2003)](<https://www.youtube.com/watch?v=9d0S6gtccE8>)
 
 Keywords: Establishing John Jay College of Criminal Justice, policing, international conferences, surviving 9/11, curriculum for policing and human dignity.
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Todd Clear:** Hello, my name is Todd Clear. We're in Denver, Colorado, on November the 20th, 2003, at the meetings of the American Society of Criminology. I'm going to be talking to Dr. Gerald Lynch, who is president of John Jay College in the City University of New York. I'm going to be talking to him about his career in criminal justice and his understanding of where the field is headed. Welcome.
 

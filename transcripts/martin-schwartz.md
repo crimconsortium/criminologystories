@@ -23,7 +23,7 @@ Video: [With Carol Gregory (2019)](<https://www.youtube.com/watch?v=xbuMbJMN2RM>
 
 Keywords: SUNY Albany, Richard Myren, University of Kentucky, University of Cincinnati, Walter DeKeseredy, violence against women, male peer support, sex assault on campus, rural criminology, corrections, polyvictimization
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Carol Gregory:** Hello, and welcome to the Oral History of Criminology Project. We're here today in Baltimore, Maryland, at the 2019 Academy of Criminal Justice Sciences meetings. My name's Carol Gregory, and I'm here with Dr. Martin Schwartz. I'm really pleased to interview an award-winning teacher, mentor, prolific author, and researcher. Marty has won the 2019 Outstanding Mentor Award, the 2018 Outstanding Teacher Award. He's been a Visiting Research Fellow at the National Institute of Justice and at the University of Melbourne in Australia. He's been an Academy Fellow of the Criminal Justice Sciences in 2008 and a Presidential Research Scholar in Social and Behavior Sciences at Ohio University.
 

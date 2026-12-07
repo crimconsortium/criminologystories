@@ -23,7 +23,7 @@ Video: [With Hilde Tubex (2014)](<https://www.youtube.com/watch?v=rxN5rC-2bWA>)
 
 Keywords: Criminology, penology, prisoners' rights, human rights, imprisonment, punishment, prison reform, criminal justice systems, sociology of law, multidisciplinary criminology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Hilde Tubex:** It's my honor and my great pleasure to introduce you, Sonja Snacken, today Professor Dr. Sonja Snacken from the Vrije University of Brussels in Belgium. This is part of the Oral History of Criminology Project. Sonja Snacken and I have known each other for very many years. She was my former teacher, my former PhD supervisor, my current colleague, and dear friend.
 

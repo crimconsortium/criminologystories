@@ -23,7 +23,7 @@ Video: [With Diego Zysman Quiros (2018)](<https://www.youtube.com/watch?v=MGlU9W
 
 Keywords: Cambridge University, Prisons Research Centre, prison officers, effects of imprisonment, prison life and values, moral performance, managerialism, suicide in prison, new penology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Diego Zysman Quiros:** Today, November 29, 2018, we are in Buenos Aires to talk about with Alison Liebling. My name is Diego Zysman Quiros. I'm from the University of Buenos Aires, Argentina. In 2001, Alison Liebling, jointly with David Price and Guy Shefer, published an influential research and book, *The Prison Officer*, then updated in 2011. This interview focuses on the story and the central concepts of that book. Alison Liebling is Professor of Criminology and Criminal Justice at the University of Cambridge and Director of the Institute of Criminology's Prison Research Centre. Her main interests lie in changing shape and effects of improvement, the role of values in criminal justice, and the role of safety, trust, and fairness in shaping the prison experience. Alison has published several books, including *Suicides in Prison*, *Prisons and Their Moral Performance*, *Prison Life*, and with Shadd Maruna, *The Effects of Imprisonment*, among others.
 

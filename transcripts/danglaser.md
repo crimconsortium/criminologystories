@@ -23,7 +23,7 @@ Video: [With Edith Flynn (1996)](<https://www.youtube.com/watch?v=1UdV8W41jEo>)
 
 Keywords: Corrections, prison research, drug treatment, the split between sociology and criminal justice
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Edith Flynn:** Hello, I'm Edith Flynn, professor of criminal justice, Northeastern University in Boston. We're here today to interview Dan Glaser, who is a professor of sociology, emeritus, University of Southern California, Los Angeles. It is a special privilege to be able to be here. I was one of many students Dan had at the University of Illinois. I think that was in the late '60s, so it's been a very long time, and it's a special privilege to be talking to him today.
 

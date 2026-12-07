@@ -23,7 +23,7 @@ Video: [With Gary Jensen (1997)](<https://www.youtube.com/watch?v=Efgx1DTfxQ0>)
 
 Keywords: social learning theory, its criticisms, early use of self-report data, personal accounts of upbringing, training, University of Washington, mentoring
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Gary Jensen:** I'm Gary Jensen, professor and chair of sociology at Vanderbilt University. I'm here today to talk with Ron Akers. I was a student of Ron Akers 30 years ago at the University of Washington, when he was a young assistant professor before he became the Ron Akers. Ron's bachelor's degree was in secondary education at Indiana State University. He got his master's degree at Kent State University and then his PHD in sociology at the University of Kentucky.
 

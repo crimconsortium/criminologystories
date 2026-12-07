@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2014)](<https://www.youtube.com/watch?v=96QeOVGlttI
 
 Keywords: USA, criminology, routine activities theory, situational crime prevention
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History Criminology Project, in conjunction with the American Society of Criminology, is pleased to present the conversation with Marcus Felson. We're coming to you in March 2014 from his office here at Texas State University, San Marcos, Texas. Just a brief bit of background on Dr. Felson. Dr. Felson started his academic career at the University of Chicago, earning a B.A. in Sociology in 1969. From there, he went to the University of Michigan, also earned a sociology degree, this time a doctoral degree in 1973, with a dissertation title of *Conspicuous Consumption and the Swelling of the Middle Class*. From there, his academic appointments began to accumulate.
 

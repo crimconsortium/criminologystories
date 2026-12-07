@@ -23,7 +23,7 @@ Video: [With Alida Merlo (2023)](<https://www.youtube.com/watch?v=rOgBo483vKU>)
 
 Keywords: Mercyhurst University, Academy of Criminal Justice Sciences, Corrections, Juvenile Justice, Rehabilitation, Criminal Justice Policy, Media, Northeastern Association of Criminal Justice Sciences
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Alida Merlo:** Hello, and welcome to the Oral History of Criminology Project. We are here today in National Harbor, Maryland, at the annual meeting of the Academy of Criminal Justice Sciences in 2023. My name is Alida Merlo, and I am very pleased to interview Peter Benekos of Mercyhurst University about his life and distinguished career in criminology and criminal justice. Let me begin by giving a synopsis of Pete's academic career and professional life. He received his baccalaureate degree from Clarion University of Pennsylvania in social sciences, his master of arts from the University of Cincinnati in sociology, and his PhD from the University of Akron in sociology with criminology as a substantive area. For 36 years, he was on the faculty at Mercyhurst University beginning in 1979.
 

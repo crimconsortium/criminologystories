@@ -23,7 +23,7 @@ Video: [With John Laub (1996)](<https://www.youtube.com/watch?v=xpvRb8oueRY>)
 
 Keywords: Studying psychology at Harvard and Stanford, working with the Gluecks, early developmental work, Cambridge-Sommerville Youth Study
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **John Laub:** We are here today with Joan McChord, Professor of Criminal Justice at Temple University. Professor McChord has had a long and distinguished career in criminology, especially concerning the study of the causes of antisocial behavior, crime, and violence. Professor McChord is probably best known for her follow-up studies of the subjects in the Cambridge-Somerville Youth Study. Among her many awards and honors, Professor McChord was given the Edwin Sutherland Award from the American Society of Criminology in 1994 for her outstanding contributions to criminology. For the record, I should say that we are meeting today, November 21st, 1996, in Chicago, Illinois, at the annual meeting of the American Society of Criminology for the Oral Histories Archives Project. Joan, I'd like to start by asking you, how did you get involved in the field of criminology?
 

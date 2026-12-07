@@ -23,7 +23,7 @@ Video: [With Derek Kreager (2019)](<https://www.youtube.com/watch?v=Zf9QbbmnkW4>
 
 Keywords: University of Colorado, University of Michigan, Boys Town, University of Nebraska, unstructured time, Penn State University, peer networks, research methodology
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Derek Kreager:** Welcome to the Oral History of Criminology Project. Today is May 31st, 2019. I am Derek Kreager, and I have the pleasure of having a conversation with Dr. Wayne Osgood in beautiful State College, Pennsylvania. Before we begin, I'm going to provide some background on Wayne's long career. If you need to correct the record, Wayne, just at any point, you can stop here.
 

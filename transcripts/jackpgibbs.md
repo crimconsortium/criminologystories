@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2014)](<https://www.youtube.com/watch?v=meYHQBwyas8
 
 Keywords: sociology of law, criminal deterrence, deviant behavior, capital punishment, social control
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History Criminology Project, in conjunction with the ASC, is proud to present an interview with Jack P. Gibbs. Jack earned his bachelor's degree, Texas Christian University in 1950, and then in 1957 earned his doctorate in sociology at the University of Oregon. Over the course of his career, he's earned a variety of different grants, which carry with them a measure of distinction. For instance, during your undergraduate years, I believe, the Fulbright grant allowed you an opportunity to study in New Zealand.
 

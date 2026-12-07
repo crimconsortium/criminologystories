@@ -23,7 +23,7 @@ Video: [With Wenona Rymond-Richmond (2013)](<https://www.youtube.com/watch?v=nSw
 
 Keywords: USA, urban crime trends, crime statistics, characteristics of persons arrested
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Wenona Rymond-Richmond:** Hi. My name is Wenona Rymond-Richmond, and I'm honored to be here with Roland Chilton to do an interview with the Oral History Project. We're at the American Society of Criminology meeting in 2003 in Atlanta.
 

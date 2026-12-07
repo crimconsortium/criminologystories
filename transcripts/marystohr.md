@@ -23,7 +23,7 @@ Video: [With Craig Hemmens (2022)](<https://www.youtube.com/watch?v=TDmEU9G9_O4>
 
 Keywords: Washington State University, marijuana legalization, justice dispensation, correctional personnel research, LGBTQIA+ correctional clientele
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Craig Hemmens:** Welcome, everyone, to this edition of the Oral History Criminology Project. I'm Craig Hemmens. Today, March 17, 2022, at the ACJS Conference, I am interviewing Dr. Mary Stohr about her accomplishments and career. Thank you very much for being here.
 

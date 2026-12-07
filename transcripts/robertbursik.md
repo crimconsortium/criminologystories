@@ -23,7 +23,7 @@ Video: [With Brendan Dooley (2011)](<https://www.youtube.com/watch?v=Q-rGH_tMJsI
 
 Keywords: Chicago School, social disorganization, Shaw & McKay, Rutgers, University of Chicago, neighborhood research
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Brendan Dooley:** The Oral History Project is taking place here at the American Society of Criminology meetings in 2011. Our first interview today is with Robert J. Bursik Jr., who was really responsible for the, much of the resurgence in the social disorganization literature most recently. Before he became the criminologist that he is he started his undergraduate at the University of Rutgers in sociology and matriculated for his Ph.D. at the University of Chicago in 1980 where he earned his degree. While at the University of Chicago he also had an appointment at the Institute for Juvenile research from 1978 to 1983. That’s Henry McKay’s old spot if. . .
 

@@ -23,7 +23,7 @@ Video: [With Sarah Shannon (2023)](<https://www.youtube.com/watch?v=lIJrGwu-tXM>
 
 Keywords: public criminology, felony disenfranchisement, collateral consequences of criminal records, reentry, desistence over the life-course, sexual harassment, health, and genocide
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup>[<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
 
 **Sarah Shannon:** We're at the American Society of Criminology meetings in 2023 in Philadelphia, Pennsylvania. I'm here to interview Christopher Uggen, who is Regents Professor of Sociology and Law and Martindale Chair in Sociology at the University of Minnesota. Chris received his Bachelor of Arts degree in Behavioral Science and Law and Criminal Justice from the University of Wisconsin in 1986. He continued his graduate work at Wisconsin, completing a Master of Science degree in Sociology in 1990 and his PhD in Sociology in 1995. Chris has received numerous honors and awards.
 
