@@ -3,7 +3,7 @@
 A structured, versioned list of every interview published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). Each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
 
 - **Source:** https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
-- **Data as of:** 2026-11-29
+- **Data as of:** 2026-11-29 for the tables in `data/`. Transcripts in `transcripts/` follow the website daily (see `CORRECTIONS.md`), so a word count in the tables can trail a corrected transcript until the next release.
 - **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
 - **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page, with a PDF copy in `transcripts/pdf/`), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
