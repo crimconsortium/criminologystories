@@ -18,3 +18,6 @@ The transcripts in `transcripts/` are copies of the pages on [criminologystories
 | Date | Interviewee | File | What changed | Reported by |
 |---|---|---|---|---|
 | 2026-12-01 | Freda Adler | [transcripts/fredaadler.md](transcripts/fredaadler.md) | Fixed a find-and-replace error that had turned "ten" into "10" (e.g. "sen10ce", "10ded", "writ10"), and one follow-up typo ("sentecing"). Fixed on the site before the first release. | Data Manager check |
+| 2026-12-27 | Cassia Spohn | [transcripts/cassia-spohn.md](transcripts/cassia-spohn.md) | "Erin" became "Eryn". | Official site, brought in automatically |
+| 2026-12-27 | Donal MacNamara | [transcripts/donalmacnamara.md](transcripts/donalmacnamara.md) | "departments)." became "departments)"; "McNamara," became "MacNamara,"; "McNamara:" became "MacNamara:". | Official site, brought in automatically |
+| 2026-12-27 | Frank E. Hagan | [transcripts/frankehagan.md](transcripts/frankehagan.md) | The page's note or formatting only; no words of the interview changed. | Official site, brought in automatically |

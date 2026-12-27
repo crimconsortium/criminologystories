@@ -13,7 +13,7 @@ recordings:
     length: "0:41:47"
     transcript_words: 6748
 source_html: "../site-archive/html/frankehagan.html"
-archived: "2026-12-01"
+archived: "2026-12-27"
 license: "CC BY-NC-SA 4.0"
 rights: "Transcript and page text © Oral History of Criminology Project, shared under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Videos are linked, not copied."
 ---
@@ -23,7 +23,7 @@ Video: [With Jay Albanese (2018)](<https://www.youtube.com/watch?v=pe3E-MoVPHs>)
 
 Keywords: criminology, research methods, Pittsburgh, Maryland, Cleveland, organized crime, political crime, white collar crime, writing
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>. (Last updated December 4, 2026.)</sup>
 
 **Jay Albanese:** Welcome to the Oral History of Criminology. We are here in New Orleans at the meetings of the Academy of Criminal Justice Sciences. We're interviewing Dr. Frank Hagan, who has had a long and distinguished career in the field, a prolific author and researcher, and we hope to find some insights today into his life and his work. Frank, you've had a very interesting background, getting degrees from three different universities, writing eight books, a number of them in multiple editions, which we're going to get to. Let's, if we could, just start at the beginning. You were born and raised outside Pittsburgh.
 

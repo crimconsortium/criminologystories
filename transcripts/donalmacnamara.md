@@ -13,7 +13,7 @@ recordings:
     length: "0:35:14"
     transcript_words: 6308
 source_html: "../site-archive/html/donalmacnamara.html"
-archived: "2026-12-01"
+archived: "2026-12-27"
 license: "CC BY-NC-SA 4.0"
 rights: "Transcript and page text © Oral History of Criminology Project, shared under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Videos are linked, not copied."
 ---
@@ -21,13 +21,13 @@ rights: "Transcript and page text © Oral History of Criminology Project, shared
 
 Video: [With Barbara Raffel Price (1996)](<https://www.youtube.com/watch?v=SPimr_bBhP4>)
 
-Keywords: Founding of American Society of Criminology, editor Criminology Studies at Columbia and New York University, emergence of the field (professional organizations and departments).
+Keywords: Founding of American Society of Criminology, editor Criminology Studies at Columbia and New York University, emergence of the field (professional organizations and departments)
 
-<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>.</sup>
+<sup>Note: This transcript has been professionally proofread but may still contain errors or unintelligible passages. To submit a correction, please</sup> [<sup>email us</sup>](mailto:consortium@crimrxiv.com)<sup>. (Last updated December 4, 2026)</sup>
 
-**Barbara:** I'm Barbara Raffel-Price, Dean of Graduate Studies at John Jay College of Criminal Justice. I'm here today to interview Professor Donal E J McNamara, who's Distinguished Professor of Criminal Justice Emeritus at John Jay College. Hi, Mac.
+**Barbara:** I'm Barbara Raffel-Price, Dean of Graduate Studies at John Jay College of Criminal Justice. I'm here today to interview Professor Donal E J MacNamara, who's Distinguished Professor of Criminal Justice Emeritus at John Jay College. Hi, Mac.
 
-**Donal E J McNamara:** Hi.
+**Donal E J MacNamara:** Hi.
 
 **Barbara:** May I call you that, although all your colleagues do, and even former students call you Mac.
 
