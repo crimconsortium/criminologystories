@@ -1,11 +1,11 @@
 # Oral History of Criminology Project: Interview Dataset
 
-A structured, versioned list of every interview published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). Each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
+A structured, versioned dataset of interviews with 142 criminologists, plus two panel discussions, published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). In the main table, each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
 
 - **Source:** first collected from https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
-- **Data as of:** 2026-11-29 for the tables in `data/`. The files in `transcripts/` are the master copy and are corrected here (see `CORRECTIONS.md`), so a word count in the tables can trail a corrected transcript until the next release.
-- **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
-- **Abstracts and keywords:** added 2026-12-28, written from the transcripts with AI assistance and not yet fully reviewed by a person (see `ABSTRACTS_AND_KEYWORDS.md`). They are on the main branch and will be part of the next numbered release.
+- **Data as of:** 2026-11-29 for the tables in `data/`. The files in `transcripts/` are the master copy and are corrected here (see `CORRECTIONS.md`). The word counts in the tables matched the transcripts on 2026-12-29; between releases they can trail a corrected transcript.
+- **Coverage:** interviews with 142 criminologists (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words (the joint interview with Jonathan Simon and Malcolm Feeley counts in both of their rows), recorded 1995-2026.
+- **Abstracts and keywords:** added 2026-12-28, written from the transcripts with AI assistance and not yet fully reviewed by a person (see `ABSTRACTS_AND_KEYWORDS.md`). First included in release v2026-12-29.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
 - **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page, with a PDF copy in `transcripts/pdf/`), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
 
@@ -27,7 +27,7 @@ A structured, versioned list of every interview published on the Oral History of
 | `data/ohcp_keywords.csv` | Standardized keywords for each transcript page (144 rows), as shown on the new site. These differ from the Keywords column of the main table, which copies the official site. |
 | `data/ohcp_keyword_list.csv` | Every keyword used in `ohcp_keywords.csv` (981 rows) with its type, subject area, broader keyword and the number of pages that carry it. |
 | `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
-| `data/ohcp_dataset.xlsx` | The main table, the videos, the other recordings, the excluded pages and the changelog as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). The abstracts and keyword tables are not in the workbook. |
+| `data/ohcp_dataset.xlsx` | The main table, the videos, the other recordings, the excluded pages and the changelog as tabs, with the abstracts, keywords and keyword list (Interviews, Videos, Abstracts, Keywords, Keyword_List, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). |
 | `UPDATING.md` | How a change made here reaches the website and every tool. |
 | `transcripts/<slug>.md` | The full page text of each interview (and the two panel pages) as readable Markdown: a header block with the name, page and video links, caption, interviewer(s), year, length and word count, then the keywords and the transcript, one paragraph per speaker turn. |
 | `transcripts/pdf/<slug>.pdf` | A PDF copy of each transcript, for reading, printing and citing. The PDFs are generated from the Markdown files, which stay the version that gets corrected; every update rebuilds them. |
@@ -71,7 +71,7 @@ Counting starts after the line "Note: This transcript has been professionally pr
 
 ## How to cite
 
-> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-12-01.1) [Data set]. https://github.com/crimconsortium/criminologystories
+> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-12-29) [Data set]. https://github.com/crimconsortium/criminologystories
 
 Please also credit the Oral History of Criminology Project (https://www.criminologystories.com/) as the source of the interviews.
 

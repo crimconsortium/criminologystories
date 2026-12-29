@@ -13,7 +13,7 @@ The transcripts were first copied from [criminologystories.com](https://www.crim
 
 1. The OHCP checks the correction against the recording and changes the file in `transcripts/`.
 2. Within the hour, the PDF copy, the word count at the top of the file and every site and tool are rebuilt from it. A change that looks like a fault, such as a transcript that is suddenly much shorter, waits for a person. Old and new text can be compared line by line in the repository history, because each speaker turn sits on its own line.
-3. The change is logged below and named in the next release's notes. Numbered releases are still made by hand, so a cited version never changes.
+3. The change is logged below and named in the next release's notes. Numbered releases are still made by hand, and a cited version never changes.
 
 ## Correction log
 
