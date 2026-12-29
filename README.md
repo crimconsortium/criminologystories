@@ -2,8 +2,8 @@
 
 A structured, versioned list of every interview published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). Each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
 
-- **Source:** https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
-- **Data as of:** 2026-11-29 for the tables in `data/`. Transcripts in `transcripts/` follow the website daily (see `CORRECTIONS.md`), so a word count in the tables can trail a corrected transcript until the next release.
+- **Source:** first collected from https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
+- **Data as of:** 2026-11-29 for the tables in `data/`. The files in `transcripts/` are the master copy and are corrected here (see `CORRECTIONS.md`), so a word count in the tables can trail a corrected transcript until the next release.
 - **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
 - **Abstracts and keywords:** added 2026-12-28, written from the transcripts with AI assistance and not yet fully reviewed by a person (see `ABSTRACTS_AND_KEYWORDS.md`). They are on the main branch and will be part of the next numbered release.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
@@ -28,6 +28,7 @@ A structured, versioned list of every interview published on the Oral History of
 | `data/ohcp_keyword_list.csv` | Every keyword used in `ohcp_keywords.csv` (981 rows) with its type, subject area, broader keyword and the number of pages that carry it. |
 | `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
 | `data/ohcp_dataset.xlsx` | The main table, the videos, the other recordings, the excluded pages and the changelog as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). The abstracts and keyword tables are not in the workbook. |
+| `UPDATING.md` | How a change made here reaches the website and every tool. |
 | `transcripts/<slug>.md` | The full page text of each interview (and the two panel pages) as readable Markdown: a header block with the name, page and video links, caption, interviewer(s), year, length and word count, then the keywords and the transcript, one paragraph per speaker turn. |
 | `transcripts/pdf/<slug>.pdf` | A PDF copy of each transcript, for reading, printing and citing. The PDFs are generated from the Markdown files, which stay the version that gets corrected; every update rebuilds them. |
 | `site-archive/html/` | The body of every page on criminologystories.com exactly as served on the archive date (site scripts, styles and embedded site data removed). |

@@ -1,0 +1,98 @@
+# This repository is the master. Whatever changes here reaches every site and tool, all built from the same version. See UPDATING.md.
+name: Keep every copy in step
+on:
+  push:
+    branches: [main]
+    paths: ["transcripts/**", "data/**", "site-archive/**", ".github/workflows/sync.yml"]
+  schedule: [{cron: "20 13 * * *"}]      # once a day as well, to finish anything that was cut off
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: "Page names whose large change a person has looked at, separated by spaces, or: all"
+        default: ""
+concurrency: {group: sync, cancel-in-progress: false}
+permissions: {contents: read}
+env:
+  ACCEPT: ${{ inputs.accept }}
+  GIT_AUTHOR_NAME: CrimConsortium sync
+  GIT_AUTHOR_EMAIL: 60745015+crimconsortium@users.noreply.github.com
+  GIT_COMMITTER_NAME: CrimConsortium sync
+  GIT_COMMITTER_EMAIL: 60745015+crimconsortium@users.noreply.github.com
+
+jobs:
+  dataset:
+    name: Check the dataset and refresh what is made from it
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: {contents: write}
+    outputs: {commit: "${{ steps.go.outputs.commit }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 0, path: dataset}
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/ohcp-explorer, path: explorer, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-dejavu-core libpango-1.0-0 libpangoft2-1.0-0 > /dev/null
+          pip install -q -e "explorer[follow]"
+      - id: go
+        run: |
+          cd explorer && explorer sync dataset --data ../dataset --accept "$ACCEPT"
+          echo "commit=$(git -C ../dataset rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  explorer:
+    name: Explorer
+    needs: dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ needs.dataset.outputs.commit }}", fetch-depth: 0, path: dataset, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/ohcp-explorer, ref: main, path: explorer, ssh-key: "${{ secrets.KEY_EXPLORER }}"}
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/ohcp-explorer-site, ref: main, path: site, ssh-key: "${{ secrets.KEY_EXPLORER_SITE }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: pip install -q -e explorer && cd explorer && explorer sync explorer --data ../dataset --site ../site --accept "$ACCEPT"
+
+  website:
+    name: Website
+    needs: dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/criminologystories-site-source, path: builder, ssh-key: "${{ secrets.KEY_WEBSITE_SOURCE }}", persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {ref: "${{ needs.dataset.outputs.commit }}", path: builder/source, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/criminologystories-site, ref: main, path: site, ssh-key: "${{ secrets.KEY_WEBSITE }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: cd builder && pip install -q -r requirements.txt && sh publish.sh ../site "${{ needs.dataset.outputs.commit }}"
+
+  tell:
+    name: Say so if a copy was left behind
+    needs: [dataset, explorer, website]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {issues: write}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      RESULTS: ${{ toJSON(needs) }}
+      TITLE: A change has not reached every copy
+    steps:
+      - run: |
+          bad=$(echo "$RESULTS" | jq -r 'to_entries[] | select(.value.result != "success") | "- \(.key): \(.value.result)"')
+          open=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number -q '.[0].number // empty')
+          if [ -n "$bad" ]; then
+            printf 'These steps did not finish, so those copies still show the earlier version. Nothing was lost.\n\n%s\n\n[What went wrong](%s). See UPDATING.md.\n\n@crimconsortium\n' "$bad" "$RUN" > body.md
+            if [ -z "$open" ]; then gh issue create --title "$TITLE" --body-file body.md; else gh issue edit "$open" --body-file body.md; fi
+          elif [ -n "$open" ]; then gh issue close "$open" --comment "Every copy is in step again."; fi

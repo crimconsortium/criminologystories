@@ -1,6 +1,8 @@
 # Transcript corrections
 
-The transcripts in `transcripts/` are copies of the pages on [criminologystories.com](https://www.criminologystories.com/). The website is the official version. Corrections are made there first. A daily check brings them in here.
+The files in `transcripts/` are the master copy of the interview transcripts. Corrections are made here first. The new project website, [OHCP Explorer](https://ohcpexplorer.crimconsortium.com/) and the other tools are rebuilt from these files by themselves.
+
+The transcripts were first copied from [criminologystories.com](https://www.criminologystories.com/), and until 2026-12-29 corrections were made there. That older site does not receive corrections made here.
 
 ## Report an error
 
@@ -9,8 +11,8 @@ The transcripts in `transcripts/` are copies of the pages on [criminologystories
 
 ## What happens next
 
-1. The OHCP checks the correction against the recording and fixes the page on the website.
-2. A daily check finds the change, usually within a day. The transcript file is replaced, its archived page and PDF copy are rebuilt, and [OHCP Explorer](https://ohcpexplorer.crimconsortium.com/) follows. A change that looks like a fault, such as a page that is suddenly much shorter, waits for a person. Its old and new text can be compared line by line in the repository history, because each speaker turn sits on its own line.
+1. The OHCP checks the correction against the recording and changes the file in `transcripts/`.
+2. Within the hour, the PDF copy, the word count at the top of the file and every site and tool are rebuilt from it. A change that looks like a fault, such as a transcript that is suddenly much shorter, waits for a person. Old and new text can be compared line by line in the repository history, because each speaker turn sits on its own line.
 3. The change is logged below and named in the next release's notes. Numbered releases are still made by hand, so a cited version never changes.
 
 ## Correction log
