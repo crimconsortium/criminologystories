@@ -75,9 +75,25 @@ jobs:
         with: {python-version: "3.12"}
       - run: cd builder && pip install -q -r requirements.txt && sh publish.sh ../site "${{ needs.dataset.outputs.commit }}"
 
+  bookmaker:
+    name: Bookmaker
+    needs: dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/ohcp-bookmaker, path: builder, ssh-key: "${{ secrets.KEY_BOOKMAKER_SOURCE }}", persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {ref: "${{ needs.dataset.outputs.commit }}", path: dataset, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {repository: crimconsortium/ohcp-bookmaker-site, ref: main, path: site, ssh-key: "${{ secrets.KEY_BOOKMAKER_SITE }}"}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: OHCP_SOURCE="$PWD/dataset" builder/publish.sh site
+
   tell:
     name: Say so if a copy was left behind
-    needs: [dataset, explorer, website]
+    needs: [dataset, explorer, website, bookmaker]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 5
