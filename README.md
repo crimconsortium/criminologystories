@@ -5,6 +5,7 @@ A structured, versioned list of every interview published on the Oral History of
 - **Source:** https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
 - **Data as of:** 2026-11-29 for the tables in `data/`. Transcripts in `transcripts/` follow the website daily (see `CORRECTIONS.md`), so a word count in the tables can trail a corrected transcript until the next release.
 - **Coverage:** 142 interviewees (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words, recorded 1995-2026.
+- **Abstracts and keywords:** added 2026-12-28, written from the transcripts with AI assistance and not yet fully reviewed by a person (see `ABSTRACTS_AND_KEYWORDS.md`). They are on the main branch and will be part of the next numbered release.
 - **Maintained by:** the CrimRxiv Consortium. Contact: consortium@crimrxiv.com
 - **Transcripts and site archive:** every interview transcript is in `transcripts/` (one Markdown file per page, with a PDF copy in `transcripts/pdf/`), and an archived copy of every page on the site is in `site-archive/`. Video files are not copied; the videos are linked.
 
@@ -22,14 +23,18 @@ A structured, versioned list of every interview published on the Oral History of
 | `data/ohcp_other_recordings.csv` | Panels and bonus videos that are not OHCP interviews per se, one row per recording, kept for reference. |
 | `data/ohcp_videos.csv` | One row per recording with video ID, length in seconds, length source, channel, upload date, raw caption, caption year, recording year, year evidence, spoken and raw word counts, words per minute. |
 | `data/ohcp_excluded_and_aliases.csv` | Every site URL that is not a row, with the reason or the canonical page it points to. |
+| `data/ohcp_abstracts.csv` | A one-paragraph abstract of each transcript page (144 rows). See `ABSTRACTS_AND_KEYWORDS.md`. |
+| `data/ohcp_keywords.csv` | Standardized keywords for each transcript page (144 rows), as shown on the new site. These differ from the Keywords column of the main table, which copies the official site. |
+| `data/ohcp_keyword_list.csv` | Every keyword used in `ohcp_keywords.csv` (981 rows) with its type, subject area, broader keyword and the number of pages that carry it. |
 | `data/changelog.csv` | Rows added, changed, unchanged or possibly removed since the previous release. |
-| `data/ohcp_dataset.xlsx` | All of the above as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). |
+| `data/ohcp_dataset.xlsx` | The main table, the videos, the other recordings, the excluded pages and the changelog as tabs (Interviews, Videos, Other_Recordings, Excluded_and_Aliases, QA_Report, Changelog). The abstracts and keyword tables are not in the workbook. |
 | `transcripts/<slug>.md` | The full page text of each interview (and the two panel pages) as readable Markdown: a header block with the name, page and video links, caption, interviewer(s), year, length and word count, then the keywords and the transcript, one paragraph per speaker turn. |
 | `transcripts/pdf/<slug>.pdf` | A PDF copy of each transcript, for reading, printing and citing. The PDFs are generated from the Markdown files, which stay the version that gets corrected; every update rebuilds them. |
 | `site-archive/html/` | The body of every page on criminologystories.com exactly as served on the archive date (site scripts, styles and embedded site data removed). |
 | `site-archive/pages/` | Readable copies of the other pages: home (with the scholar list), About, Publications, the two publication pages and the University of Missouri-St. Louis page. |
 | `site-archive/images/` | Scholar portraits and the site logos. |
 | `site-archive/manifest.csv` | Every archived file with its source URL, archive date and SHA-256 checksum. |
+| `ABSTRACTS_AND_KEYWORDS.md` | How the abstracts, keywords and keyword list were made, and what has and has not been reviewed. |
 | `CORRECTIONS.md` | How transcript corrections are made, and the log of corrections. |
 | `state/manifest.json` | Per page: slug, PubPub page id, updatedAt, content fingerprint, first seen, last checked. Used to detect changes on refresh. |
 
@@ -44,7 +49,7 @@ A structured, versioned list of every interview published on the Oral History of
 | 5 | Video Length (H:MM:SS) | Total length of the page's recordings. Each length comes from the YouTube watch page's own metadata (`lengthSeconds`). Never estimated. |
 | 6 | Interviewer(s) | Parsed from the caption under the video; several names in one recording are joined with "; ". |
 | 7 | Year | The recording year (see rule below). |
-| 8 | Keywords | The page's keywords paragraph, label removed, otherwise verbatim. |
+| 8 | Keywords | The page's keywords paragraph on the official site, label removed, otherwise verbatim. Standardized keywords are in `data/ohcp_keywords.csv`. |
 | 9 | Transcript Word Count | Spoken words only (see rule below), totalled across the page's recordings. Blank when the page has no transcript. |
 | 10 | QA Status | OK (passes every check), REVIEW (one or more flags), or UNREACHABLE. |
 | 11 | QA Notes | Flag codes separated by "; ". Definitions are in the QA_Report tab. |
