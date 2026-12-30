@@ -1,6 +1,6 @@
 # Abstracts and keywords
 
-Three tables in `data/` describe what each interview is about. They were written from the transcripts in this repository in December 2026, with AI assistance, for the new OHCP site (in preview at https://criminologystories.crimconsortium.com/). The new site and the other OHCP tools read them from here, so this repository holds the one copy that gets corrected.
+Three tables in `data/` describe what each interview is about. They were written from the transcripts in this repository in December 2026, with AI assistance, for the new OHCP site (in preview at https://www.criminologystories.com/). The new site and the other OHCP tools read them from here, so this repository holds the one copy that gets corrected.
 
 They are separate from the Keywords column in `data/ohcp_interviews.csv`, which records the keywords on each page of the official site, word for word.
 
