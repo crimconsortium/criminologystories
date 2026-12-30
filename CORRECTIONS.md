@@ -1,6 +1,6 @@
 # Transcript corrections
 
-The files in `transcripts/` are the master copy of the interview transcripts. Corrections are made here first. The new project website, [OHCP Explorer](https://ohcpexplorer.crimconsortium.com/) and the other tools are rebuilt from these files by themselves.
+The files in `transcripts/` are the master copy of the interview transcripts. Corrections are made here first. The new project website, [OHCP Explorer](https://explorer.criminologystories.com/) and the other tools are rebuilt from these files by themselves.
 
 The transcripts were first copied from [criminologystories.com](https://www.criminologystories.com/), and until 2026-12-29 corrections were made there. That older site does not receive corrections made here.
 
