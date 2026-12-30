@@ -23,6 +23,8 @@ If any step stops, an issue titled "A change has not reached every copy" opens h
 
 A transcript that lost more than 15% of its spoken words, or more than 25 edited at once, waits for a person. To let it through, open Actions, "Keep every copy in step", Run workflow, and type the page name (or `all`) in the accept box.
 
+GitHub switches off scheduled jobs after 60 days without activity in a public repository. If nothing has changed here for 40 days, the workflow adds an empty commit, which changes no file, to keep the daily check on.
+
 ## What does not happen by itself
 
 - Numbered releases, the tables in `data/ohcp_interviews.csv` and `data/ohcp_videos.csv`, and the workbook.

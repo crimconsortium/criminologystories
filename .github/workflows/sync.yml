@@ -112,3 +112,23 @@ jobs:
             printf 'These steps did not finish, so those copies still show the earlier version. Nothing was lost.\n\n%s\n\n[What went wrong](%s). See UPDATING.md.\n\n@crimconsortium\n' "$bad" "$RUN" > body.md
             if [ -z "$open" ]; then gh issue create --title "$TITLE" --body-file body.md; else gh issue edit "$open" --body-file body.md; fi
           elif [ -n "$open" ]; then gh issue close "$open" --comment "Every copy is in step again."; fi
+
+  # GitHub switches off scheduled jobs in a public repository after 60 days without activity.
+  # After 40 quiet days this adds an empty commit, which changes no file, so the daily check stays on.
+  awake:
+    name: Keep the daily check switched on
+    needs: [dataset, explorer, website, bookmaker]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          days=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          echo "Days since the last change: $days"
+          if [ "$days" -ge 40 ]; then
+            git commit --allow-empty -m "Keep the daily check switched on (no files changed)"
+            git push
+          fi
