@@ -2,7 +2,7 @@
 
 A structured, versioned dataset of interviews with 142 criminologists, plus two panel discussions, published on the Oral History of Criminology Project (OHCP) website, [criminologystories.com](https://www.criminologystories.com/). In the main table, each row is one interviewee (one page on the site), with the page, video link(s), length, interviewer(s), recording year(s), keywords and transcript word count. The few pages that hold more than one recording keep them all in that one row; the Videos file lists every recording on its own line.
 
-- **Source:** first collected from https://www.criminologystories.com/ (the OHCP website, hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
+- **Source:** first collected from https://www.criminologystories.com/ (the OHCP website, then hosted on PubPub), plus each video's YouTube watch page for length, channel and upload date.
 - **Data as of:** 2026-11-29 for the tables in `data/`. The files in `transcripts/` are the master copy and are corrected here (see `CORRECTIONS.md`). The word counts in the tables matched the transcripts on 2026-12-29; between releases they can trail a corrected transcript.
 - **Coverage:** interviews with 142 criminologists (rows, one per page), 144 recordings, 143 unique videos totalling 146:20:05 (about 146.3 hours), 1,239,960 transcript words (the joint interview with Jonathan Simon and Malcolm Feeley counts in both of their rows), recorded 1995-2026.
 - **Abstracts and keywords:** added 2026-12-28, written from the transcripts with AI assistance and not yet fully reviewed by a person (see `ABSTRACTS_AND_KEYWORDS.md`). First included in release v2026-12-29.
@@ -71,7 +71,7 @@ Counting starts after the line "Note: This transcript has been professionally pr
 
 ## How to cite
 
-> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-12-29) [Data set]. https://github.com/crimconsortium/criminologystories
+> CrimRxiv Consortium. (2026). *Oral History of Criminology Project: Interview Dataset* (Version v2026-12-30) [Data set]. https://github.com/crimconsortium/criminologystories
 
 Please also credit the Oral History of Criminology Project (https://www.criminologystories.com/) as the source of the interviews.
 

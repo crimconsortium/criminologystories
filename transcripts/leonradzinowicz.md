@@ -14,7 +14,7 @@ recordings:
     transcript_words: 6998
   - id: "leonradzinowicz#bonus-content"
     type: "Bonus content"
-    video_url: "https://assets.pubpub.org/dw6z5wde/Radzinowicz_1985(MastersInCriminology)-51764966905330.mp4"
+    video_url: "https://www.criminologystories.com/media/leonradzinowicz-1985.mp4"
     caption: "With Robert Mutchnick and Paul McCauley (1985)"
     participants: "Robert Mutchnick; Paul McCauley"
     year: 1985
@@ -279,7 +279,7 @@ The problems that are involved he does not know that the raw material elaborated
 
 # Bonus Interview
 
-Video (hosted on the site): [With Robert Mutchnick and Paul McCauley (1985)](<https://assets.pubpub.org/dw6z5wde/Radzinowicz_1985(MastersInCriminology)-51764966905330.mp4>)
+Video (hosted on the site): [With Robert Mutchnick and Paul McCauley (1985)](<https://www.criminologystories.com/media/leonradzinowicz-1985.mp4>)
 
 Keywords: Institute of Criminology at Cambridge, Hermann Mannheim, National Commission on the Causes of Violence (President Lyndon Johnson), Royal Commission on Capital Punishment, historical criminology
 
